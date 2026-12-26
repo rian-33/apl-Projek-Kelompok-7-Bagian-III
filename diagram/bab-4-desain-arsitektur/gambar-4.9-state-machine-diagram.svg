@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="481.89pt" height="150pt" viewBox="0 0 481.89 150" version="1.1">
+ <title>Gambar 4.9 State machine diagram Permohonan</title>
+ <rect width="481.89" height="150" fill="#ffffff"/>
+ <g fill="none" stroke="#000000" stroke-width="0.9">
+  <!-- diagram frame -->
+  <rect x="3" y="3" width="475.89" height="144"/>
+  <path d="M3 21 H172 L180 13 V3"/>
+  <!-- states -->
+  <rect x="82" y="36" width="96" height="96" rx="10"/>
+  <rect x="362" y="36" width="96" height="34" rx="10"/>
+  <rect x="362" y="98" width="96" height="34" rx="10"/>
+  <!-- transitions -->
+  <path d="M34 84 H81.5 M73.5 80 L81.5 84 L73.5 88"/>
+  <path d="M178 53 H361.5 M353.5 49 L361.5 53 L353.5 57"/>
+  <path d="M178 115 H361.5 M353.5 111 L361.5 115 L353.5 119"/>
+ </g>
+ <!-- initial pseudostate -->
+ <circle cx="29" cy="84" r="5.5" fill="#000000"/>
+ <g fill="#000000" font-family="Calibri, Carlito, 'Segoe UI', Arial, sans-serif" font-size="10">
+  <text x="9" y="15.5"><tspan font-weight="700">state machine</tspan> Permohonan</text>
+  <g text-anchor="middle">
+   <text x="130" y="87">Menunggu</text>
+   <text x="410" y="56">Diterima</text>
+   <text x="410" y="118">Ditolak</text>
+   <text x="268" y="47">setujui()</text>
+   <text x="268" y="109">tolak(alasan) / lepaskan(slot)</text>
+  </g>
+ </g>
+</svg>
