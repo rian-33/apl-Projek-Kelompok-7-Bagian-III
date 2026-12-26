@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="481.89pt" height="306pt" viewBox="0 0 481.89 306" version="1.1">
+ <title>Gambar 4.8 Activity diagram peminjaman ruangan</title>
+ <defs>
+  <marker id="flow" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5 0.5 L6 3 L0.5 5.5" fill="none" stroke="#000000" stroke-width="0.9"/></marker>
+ </defs>
+ <rect width="481.89" height="306" fill="#ffffff"/>
+ <g fill="none" stroke="#000000" stroke-width="0.9">
+  <rect x="3" y="3" width="475.89" height="300"/>
+  <path d="M3 19 H478.89 M120 3 V303 M260 3 V303 M370 3 V303"/>
+  <path d="M19 40 H30" marker-end="url(#flow)"/>
+  <path d="M112 40 H142" marker-end="url(#flow)"/>
+  <path d="M192 52 V62" marker-end="url(#flow)"/>
+  <path d="M184 70 H112" marker-end="url(#flow)"/>
+  <path d="M30 70 H20.5" marker-end="url(#flow)"/>
+  <path d="M192 78 V104" marker-end="url(#flow)"/>
+  <path d="M242 116 H270" marker-end="url(#flow)"/>
+  <path d="M313 128 V140" marker-end="url(#flow)"/>
+  <path d="M321 148 H378" marker-end="url(#flow)"/>
+  <path d="M313 156 V176" marker-end="url(#flow)"/>
+  <path d="M423 160 V176" marker-end="url(#flow)"/>
+  <path d="M415 184 H321" marker-end="url(#flow)"/>
+  <path d="M305 184 H242" marker-end="url(#flow)"/>
+  <path d="M423 192 V222 H242" marker-end="url(#flow)"/>
+  <path d="M192 234 V244" marker-end="url(#flow)"/>
+  <path d="M142 184 H130 V252 H184" marker-end="url(#flow)"/>
+  <path d="M192 260 V270" marker-end="url(#flow)"/>
+  <path d="M142 282 H112" marker-end="url(#flow)"/>
+  <path d="M30 282 H20.5" marker-end="url(#flow)"/>
+  <rect x="30" y="28" width="82" height="24" rx="7" fill="#ffffff"/>
+  <rect x="142" y="28" width="100" height="24" rx="7" fill="#ffffff"/>
+  <rect x="30" y="58" width="82" height="24" rx="7" fill="#ffffff"/>
+  <rect x="142" y="104" width="100" height="24" rx="7" fill="#ffffff"/>
+  <rect x="270" y="104" width="86" height="24" rx="7" fill="#ffffff"/>
+  <rect x="378" y="136" width="90" height="24" rx="7" fill="#ffffff"/>
+  <rect x="142" y="172" width="100" height="24" rx="7" fill="#ffffff"/>
+  <rect x="142" y="210" width="100" height="24" rx="7" fill="#ffffff"/>
+  <rect x="142" y="270" width="100" height="24" rx="7" fill="#ffffff"/>
+  <rect x="30" y="270" width="82" height="24" rx="7" fill="#ffffff"/>
+  <path d="M192 62 L200 70 L192 78 L184 70 Z" fill="#ffffff"/>
+  <path d="M313 140 L321 148 L313 156 L305 148 Z" fill="#ffffff"/>
+  <path d="M423 176 L431 184 L423 192 L415 184 Z" fill="#ffffff"/>
+  <path d="M313 176 L321 184 L313 192 L305 184 Z" fill="#ffffff"/>
+  <path d="M192 244 L200 252 L192 260 L184 252 Z" fill="#ffffff"/>
+  <circle cx="14" cy="70" r="5.5" fill="#ffffff"/>
+  <circle cx="14" cy="282" r="5.5" fill="#ffffff"/>
+ </g>
+ <g fill="#000000"><circle cx="14" cy="40" r="5"/><circle cx="14" cy="70" r="3.2"/><circle cx="14" cy="282" r="3.2"/></g>
+ <g font-family="Calibri, Carlito, 'Segoe UI', Arial, sans-serif" font-size="9" fill="#000000">
+  <g text-anchor="middle">
+   <text x="61.5" y="14" font-weight="700">Mahasiswa</text>
+   <text x="190" y="14" font-weight="700">Sistem</text>
+   <text x="315" y="14" font-weight="700">Laboran</text>
+   <text x="424.5" y="14" font-weight="700">Kepala Laboratorium</text>
+   <text x="71" y="38.5">Isi dan kirim</text>
+   <text x="71" y="48.5">permohonan</text>
+   <text x="192" y="38.5">Periksa hak akses</text>
+   <text x="192" y="48.5">dan slot</text>
+   <text x="71" y="68.5">Terima pesan</text>
+   <text x="71" y="78.5">kegagalan</text>
+   <text x="192" y="114.5">Simpan permohonan</text>
+   <text x="192" y="124.5">(Menunggu)</text>
+   <text x="313" y="114.5">Periksa</text>
+   <text x="313" y="124.5">kelengkapan</text>
+   <text x="423" y="146.5">Putuskan</text>
+   <text x="423" y="156.5">permohonan</text>
+   <text x="192" y="182.5">Ubah ke Ditolak,</text>
+   <text x="192" y="192.5">lepaskan slot</text>
+   <text x="192" y="225">Ubah ke Diterima</text>
+   <text x="192" y="280.5">Catat audit,</text>
+   <text x="192" y="290.5">kirim notifikasi</text>
+   <text x="71" y="280.5">Lihat status</text>
+   <text x="71" y="290.5">permohonan</text>
+  </g>
+  <text x="140" y="66">[gagal]</text>
+  <text x="197" y="89">[akses sah,</text>
+  <text x="197" y="99">slot kosong]</text>
+  <text x="325" y="144">[lengkap]</text>
+  <text x="318" y="164">[belum</text>
+  <text x="318" y="173">lengkap]</text>
+  <text x="374" y="180">[ditolak]</text>
+  <text x="428" y="203">[disetujui]</text>
+ </g>
+</svg>
