@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="481.889764pt" height="246.614173pt" viewBox="0 0 481.889764 246.614173" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 246.614173 
+L 481.889764 246.614173 
+L 481.889764 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 2.834646 43.937008 
+L 479.055118 43.937008 
+L 479.055118 2.834646 
+L 2.834646 2.834646 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 2.834646 102.614173 
+L 479.055118 102.614173 
+L 479.055118 61.511811 
+L 2.834646 61.511811 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 2.834646 161.291339 
+L 479.055118 161.291339 
+L 479.055118 120.188976 
+L 2.834646 120.188976 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 2.834646 219.968504 
+L 479.055118 219.968504 
+L 479.055118 178.866142 
+L 2.834646 178.866142 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 240.944882 43.937008 
+L 240.944882 61.511811 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke-dasharray: 4.5,2.7; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 240.944882 102.614173 
+L 240.944882 120.188976 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke-dasharray: 4.5,2.7; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 240.944882 161.291339 
+L 240.944882 178.866142 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke-dasharray: 4.5,2.7; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 5.669291 236.692913 
+L 36.850394 236.692913 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke-dasharray: 4.5,2.7; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 103.464567 36.850394 
+L 273.543307 36.850394 
+L 273.543307 9.92126 
+L 103.464567 9.92126 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 279.212598 36.850394 
+L 449.291339 36.850394 
+L 449.291339 9.92126 
+L 279.212598 9.92126 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 79.370079 95.527559 
+L 153.637795 95.527559 
+L 153.637795 68.598425 
+L 79.370079 68.598425 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 159.307087 95.527559 
+L 233.574803 95.527559 
+L 233.574803 68.598425 
+L 159.307087 68.598425 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 239.244094 95.527559 
+L 313.511811 95.527559 
+L 313.511811 68.598425 
+L 239.244094 68.598425 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 319.181102 95.527559 
+L 393.448819 95.527559 
+L 393.448819 68.598425 
+L 319.181102 68.598425 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 399.11811 95.527559 
+L 473.385827 95.527559 
+L 473.385827 68.598425 
+L 399.11811 68.598425 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 79.370079 154.204724 
+L 140.314961 154.204724 
+L 140.314961 127.275591 
+L 79.370079 127.275591 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 145.984252 154.204724 
+L 206.929134 154.204724 
+L 206.929134 127.275591 
+L 145.984252 127.275591 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 212.598425 154.204724 
+L 273.543307 154.204724 
+L 273.543307 127.275591 
+L 212.598425 127.275591 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 279.212598 154.204724 
+L 340.15748 154.204724 
+L 340.15748 127.275591 
+L 279.212598 127.275591 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 345.826772 154.204724 
+L 406.771654 154.204724 
+L 406.771654 127.275591 
+L 345.826772 127.275591 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 412.440945 154.204724 
+L 473.385827 154.204724 
+L 473.385827 127.275591 
+L 412.440945 127.275591 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 191.338583 212.88189 
+L 361.417323 212.88189 
+L 361.417323 185.952756 
+L 191.338583 185.952756 
+z
+" clip-path="url(#pd1db25099f)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="39.685039" y="26.319264" transform="rotate(-0 39.685039 26.319264)">Presentasi</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="188.503937" y="26.405046" transform="rotate(-0 188.503937 26.405046)">Antarmuka web</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="364.251969" y="26.405046" transform="rotate(-0 364.251969 26.405046)">Controller REST API</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="39.685039" y="84.324242" transform="rotate(-0 39.685039 84.324242)">Aplikasi</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(101.530187 78.944633)">Layanan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(96.090109 90.257211)">Autentikasi</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(181.467195 78.944633)">Layanan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(172.707664 90.248773)">Ketersediaan</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(261.404203 78.944633)">Layanan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(253.564359 89.351586)">Peminjaman</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(341.341211 78.944633)">Layanan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(345.048086 90.08143)">Status</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(421.278219 78.944633)">Layanan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(418.637984 89.49643)">Kebijakan</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(19.630508 138.573126)">Akses data</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(15.612852 148.165157)">dan integrasi</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(97.532207 138.584376)">Jadwal</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(90.244317 148.030861)">Repository</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(152.823959 138.584376)">Permohonan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(156.85849 148.030861)">Repository</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(225.456882 137.823595)">Kebijakan</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(223.472663 148.030861)">Repository</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(299.811758 138.575939)">Audit</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(290.086836 148.030861)">Repository</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(359.770853 137.817267)">Penyedia</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(360.362884 148.925939)">Identitas</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(426.727448 137.678751)">Pengirim</text>
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif" transform="translate(425.828855 148.951954)">Notifikasi</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="39.685039" y="201.604042" transform="rotate(-0 39.685039 201.604042)">Penyimpanan</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: middle" x="276.377953" y="202.436542" transform="rotate(-0 276.377953 202.436542)">Basis data relasional</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; text-anchor: start" x="41.102362" y="238.942913" transform="rotate(-0 41.102362 238.942913)">bergantung pada lapisan tepat di bawahnya</text>
+   </g>
+   <g id="line2d_5">
+    <path d="M 244.062992 54.708661 
+L 240.944882 61.511811 
+L 237.826772 54.708661 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 244.062992 113.385827 
+L 240.944882 120.188976 
+L 237.826772 113.385827 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 244.062992 172.062992 
+L 240.944882 178.866142 
+L 237.826772 172.062992 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 30.047244 233.574803 
+L 36.850394 236.692913 
+L 30.047244 239.811024 
+" clip-path="url(#pd1db25099f)" style="fill: none; stroke: #000000; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd1db25099f">
+   <rect x="0" y="0" width="481.889764" height="246.614173"/>
+  </clipPath>
+ </defs>
+</svg>
