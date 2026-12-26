@@ -1,6 +1,6 @@
 # T01 — Konteks dan Stakeholder
 
-## 1.1 Latar belakang dan masalah utama
+## 1.1 Latar belakang dan masalah utama 
 
 Layanan Peminjaman Ruang Laboratorium FIKOM UMI berada di bawah subsistem Layanan Pendukung Kampus pada Smart Campus UMI. Mahasiswa boleh memakai laboratorium di luar jadwal praktikum selama ruangan tidak dipakai kegiatan lain dan izin sudah diperoleh. Saat ini izin diajukan dengan menemui atau menghubungi laboran.
 
