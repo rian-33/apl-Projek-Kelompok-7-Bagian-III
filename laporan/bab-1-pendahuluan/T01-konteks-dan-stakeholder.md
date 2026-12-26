@@ -34,4 +34,4 @@ Layanan Peminjaman Ruang Laboratorium FIKOM UMI berada di bawah subsistem Layana
 
 ![Gambar 1.1](gambar/gambar-1-1-peta-stakeholder.png)
 
-**Gambar 1.1** Peta power/interest stakeholder. Penilaian power dan interest adalah analisis tim.
+**Gambar 1.1** Peta power/interest stakeholder. Penilaian power dan interest adalah analisis tim.  
