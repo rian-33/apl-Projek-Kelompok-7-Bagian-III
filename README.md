@@ -39,6 +39,24 @@
 | **BAB VI – Penutup** | Kesimpulan dan rekomendasi |
 | Daftar pustaka dan lampiran | Referensi IEEE, ADR lengkap, serta bukti studi kasus seperti wawancara, survei, atau observasi |
 
+## Struktur folder
+
+```text
+laporan/
+├── bab-3-iterasi-add/          T07, T08, T09
+├── bab-4-desain-arsitektur/    T19, T20, T21
+├── bab-6-penutup/              T30
+└── daftar-pustaka/             T32
+diagram/
+├── bab-3-iterasi-add/          Gambar 3.1, 3.2, 3.3
+└── bab-4-desain-arsitektur/    Gambar 4.2, 4.11, 4.12
+```
+
+- Isi laporan disimpan di `laporan/` pada folder babnya. Satu tugas satu berkas, dan nama berkas diawali ID tugas, misalnya `T12-class-diagram.md`.
+- Gambar disimpan di `diagram/` pada folder bab yang sama, satu berkas untuk setiap gambar. Nama berkas diawali nomor gambar, misalnya `gambar-4.2-blueprint.svg`.
+- Folder bab lain memakai nama `bab-1-pendahuluan`, `bab-2-driver-arsitektur`, `bab-5-evaluasi-arsitektur`, dan `lampiran`.
+- Folder berikut dibuat saat isinya tersedia: `adr/` untuk ADR (T31), `bukti-data/` untuk bukti wawancara (T02), `bukti-evaluasi/` untuk hasil uji (T28), dan `hasil/` untuk PDF akhir (T32).
+
 ## Pembagian tugas
 
 Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjutkan). Setiap item memiliki satu PIC agar tanggung jawab tidak tertukar.
@@ -60,14 +78,14 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 
 | ID | Item pekerjaan | Target keluaran | Status |
 |---|---|---|---|
-| T07 | Iterasi ADD 1 | BAB III, §3.1–3.2 | Tunda |
-| T08 | Iterasi ADD 2 | BAB III, §3.2 | Tunda |
-| T09 | Iterasi ADD 3 | BAB III, §3.2 | Tunda |
-| T19 | Blueprint arsitektur | BAB IV, §4.1.2 | Tunda |
-| T20 | Gaya arsitektur terpilih | BAB IV, §4.2 | Tunda |
-| T21 | Pola arsitektur terpilih | BAB IV, §4.2 | Tunda |
-| T30 | Kesimpulan dan rekomendasi | BAB VI | Tunda |
-| T32 | Referensi dan finalisasi | Daftar pustaka dan PDF akhir | Tunda |
+| T07 | Iterasi ADD 1 | [BAB III, §3.1–3.2](laporan/bab-3-iterasi-add/T07-peta-dan-iterasi-1.md) | Selesai |
+| T08 | Iterasi ADD 2 | [BAB III, §3.2](laporan/bab-3-iterasi-add/T08-iterasi-2.md) | Selesai |
+| T09 | Iterasi ADD 3 | [BAB III, §3.2](laporan/bab-3-iterasi-add/T09-iterasi-3.md) | Selesai |
+| T19 | Blueprint arsitektur | [BAB IV, §4.1.2](laporan/bab-4-desain-arsitektur/T19-blueprint.md) | Selesai |
+| T20 | Gaya arsitektur terpilih | [BAB IV, §4.2](laporan/bab-4-desain-arsitektur/T20-gaya-arsitektur.md) | Selesai |
+| T21 | Pola arsitektur terpilih | [BAB IV, §4.2](laporan/bab-4-desain-arsitektur/T21-pola-arsitektur.md) | Selesai |
+| T30 | Kesimpulan dan rekomendasi | [BAB VI](laporan/bab-6-penutup/T30-kesimpulan-dan-rekomendasi.md) | Tunda, menunggu BAB IV selesai |
+| T32 | Referensi dan finalisasi | [Daftar pustaka](laporan/daftar-pustaka/T32-daftar-pustaka.md) dan PDF akhir | Tunda, menunggu semua bagian digabung |
 
 ### Muhammad Adrian
 
@@ -99,7 +117,7 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 
 | Selesai | Tunda | Gagal | Total item |
 |---:|---:|---:|---:|
-| 0 | 32 | 0 | 32 |
+| 6 | 26 | 0 | 32 |
 
 ## Panduan pembaruan
 
