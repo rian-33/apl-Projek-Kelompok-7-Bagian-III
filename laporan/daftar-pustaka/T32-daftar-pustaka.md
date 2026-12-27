@@ -3,9 +3,9 @@
 **Nama:** Rendi Pratama  
 **NIM:** 13020240184  
 **Bagian:** T32 – Referensi dan finalisasi  
-**Status:** Tunda, menunggu semua bagian digabung
+**Status:** Selesai
 
-Nomor mengikuti urutan kemunculan di laporan. Sumber baru dari anggota lain ditambahkan di akhir, lalu nomornya disusun ulang saat penggabungan.
+Nomor di bawah ini dipakai oleh berkas di folder `laporan/` dan `adr/`. Pada [PDF akhir](../../hasil/FinalProject_C4_Kelompok07_PeminjamanRuangLab.pdf), nomornya disusun ulang menurut urutan kemunculan.
 
 [1] H. Cervantes and R. Kazman, _Designing Software Architectures: A Practical Approach_. Boston, MA, USA: Addison-Wesley, 2016.
 
