@@ -1,0 +1,21 @@
+Hasil uji QA-02
+Waktu: 24-12-2026 13:26
+Lingkungan: MariaDB 11.4.8-MariaDB, Python 3.14.7, Windows 11, klien dan server pada satu komputer
+Pengaturan utas server: one-thread-per-connection
+Beban: 100 pengajuan serentak pada satu slot, 20 putaran, batas tunggu kunci 3 detik
+
+dengan penguncian (ADR-003)
+  putaran sesuai target (1 tersimpan, 99 ditolak): 20 dari 20
+  permohonan tersimpan per putaran: 1 sampai 1
+  jumlah bentrok: 0
+  melewati batas tunggu: 0; galat: 0
+  pengajuan aktif bersamaan (puncak per putaran): 100 sampai 100
+  waktu pengajuan terlama: median 24.9 ms, maksimum 32.8 ms
+
+pembanding tanpa penguncian
+  putaran sesuai target (1 tersimpan, 99 ditolak): 0 dari 20
+  permohonan tersimpan per putaran: 9 sampai 100
+  jumlah bentrok: 1589
+  melewati batas tunggu: 0; galat: 0
+  pengajuan aktif bersamaan (puncak per putaran): 99 sampai 100
+  waktu pengajuan terlama: median 43.5 ms, maksimum 164.6 ms

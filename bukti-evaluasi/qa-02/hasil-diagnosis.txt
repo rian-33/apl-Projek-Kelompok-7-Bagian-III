@@ -1,0 +1,18 @@
+pengaturan bawaan, server ke-1, putaran 1: pemenang  3021.6 ms, median semua  3029.0 ms, melewati batas tunggu 5
+pengaturan bawaan, server ke-1, putaran 2: pemenang   484.5 ms, median semua   488.7 ms, melewati batas tunggu 0
+pengaturan bawaan, server ke-1, putaran 3: pemenang    12.5 ms, median semua    16.1 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-1, putaran 1: pemenang    12.1 ms, median semua    15.1 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-1, putaran 2: pemenang    12.6 ms, median semua    15.9 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-1, putaran 3: pemenang     9.0 ms, median semua    16.0 ms, melewati batas tunggu 0
+pengaturan bawaan, server ke-2, putaran 1: pemenang  3010.9 ms, median semua  3016.7 ms, melewati batas tunggu 4
+pengaturan bawaan, server ke-2, putaran 2: pemenang   640.2 ms, median semua   644.3 ms, melewati batas tunggu 0
+pengaturan bawaan, server ke-2, putaran 3: pemenang    12.0 ms, median semua    15.9 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-2, putaran 1: pemenang    11.2 ms, median semua    16.5 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-2, putaran 2: pemenang    12.0 ms, median semua    14.6 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-2, putaran 3: pemenang     8.8 ms, median semua    15.2 ms, melewati batas tunggu 0
+pengaturan bawaan, server ke-3, putaran 1: pemenang  3174.7 ms, median semua  3173.3 ms, melewati batas tunggu 6
+pengaturan bawaan, server ke-3, putaran 2: pemenang   327.9 ms, median semua   335.2 ms, melewati batas tunggu 0
+pengaturan bawaan, server ke-3, putaran 3: pemenang     8.0 ms, median semua    15.1 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-3, putaran 1: pemenang    12.5 ms, median semua    15.9 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-3, putaran 2: pemenang     8.6 ms, median semua    15.3 ms, melewati batas tunggu 0
+satu utas per koneksi, server ke-3, putaran 3: pemenang     8.8 ms, median semua    15.6 ms, melewati batas tunggu 0
