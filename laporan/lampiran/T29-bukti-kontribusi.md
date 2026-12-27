@@ -3,22 +3,22 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T29 – Repository dan bukti kontribusi  
-**Status:** Tunda, menunggu semua anggota mengunggah bagiannya
+**Status:** Tunda, menunggu data commit terakhir setelah semua unggahan
 
 Repository: https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III
 
-Data diambil dari `git log` branch `main` sampai commit `7a54f3c`, 27 Desember 2026 (WITA). Commit penggabungan (_merge_) tidak dihitung.
+Data diambil dari `git log` branch `main` sampai commit `3ab5a0b`, 27 Desember 2026 (WITA). Commit penggabungan (_merge_) tidak dihitung.
 
 ## Anggota dan akun
 
 | Nama | NIM | Akun GitHub | Commit | Tugas yang sudah diunggah |
 |---|---|---|---:|---|
-| Muh. Ammar Samkhan | 13020240112 | `[belum diketahui]` | 0 | Belum ada |
+| Muh. Ammar Samkhan | 13020240112 | Ammar1234567-gif | 30 | T01–T06, T10, T11 |
 | Rendi Pratama | 13020240184 | RenDY-16 | 10 | T07, T08, T09, T19, T20, T21, T30, T32 |
-| Muhammad Adrian | 13020240262 | `[belum dikonfirmasi]` | 0 | Belum ada |
-| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 3 | T13, T14, T15 |
+| Muhammad Adrian | 13020240262 | rian-33 | 2 | T12, T16, T17, T18, T22, T23, T24, T25 |
+| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 8 | T13, T14, T15, draf T26–T29 dan T31 |
 
-Akun rian-33, pemilik repository, membuat 2 commit README. Pemilik akun ini belum dikonfirmasi, sehingga commit-nya belum dihitung untuk anggota mana pun.
+Muhammad Adrian memakai akun rian-33, pemilik repository. Jumlah commit pada tabel belum mencakup commit unggahan berkas T12–T25 dan pembaruan lampiran ini.
 
 ## Daftar commit
 
@@ -39,3 +39,38 @@ Akun rian-33, pemilik repository, membuat 2 commit README. Pemilik akun ini belu
 | [587f0b4](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/587f0b4826119c1c53705f5b7eeb8fcbe1099ad3) | Fhmii-png | [T15] Tambah state machine diagram |
 | [8c5f87a](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8c5f87a585d48833d1d48937a38767ef0b74f0f9) | Fhmii-png | [T13] Tambah sequence diagram |
 | [a459adf](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a459adfc561c8196afd268de7c8dddec4a68a014) | Fhmii-png | [T14] Tambah activity diagram |
+| [77709c9](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/77709c9fca21dd596fba302726d16f81187be95b) | Fhmii-png | [T31] Tambah draf ADR |
+| [bf6005a](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/bf6005ab7ea0b4809872f343750013a40f7290f6) | Fhmii-png | [T28] Tambah draf pengujian skenario QA |
+| [1ad3338](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/1ad333825554e5b7fb886fe950732efc5be2c345) | Fhmii-png | [T26] Tambah draf evaluasi ATAM |
+| [c42f3f5](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c42f3f53a2c9fa548d2519e0392dc44748f2a859) | Fhmii-png | [T27] Tambah draf pelacakan driver |
+| [5ea1c91](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/5ea1c913d477fd3c774a461c1544239b18a7dd4f) | Fhmii-png | [T29] Tambah draf bukti kontribusi |
+| [8981d07](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8981d07efa68cb6ad7d4cf458fb66101b50d6e92) | Ammar1234567-gif | Create T01-konteks-dan-stakeholder.md |
+| [62cf3db](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/62cf3db1e5267b016008ffb5d232d8fb6d13c18c) | Ammar1234567-gif | tambah-konteks-dan-stakeholder.md |
+| [c8247a7](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c8247a7095be4b004d7a765a44192fa1aad33b06) | Ammar1234567-gif | [T01] Tambah konteks dan stakeholder |
+| [7b4b981](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/7b4b98198109777ff8e5598f4bff1e45a08cf4e1) | Ammar1234567-gif | [T03] Tambah kebutuhan fungsional |
+| [f640280](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f6402808452bf9bec53c5000440ce96eb45820a3) | Ammar1234567-gif | [T04] Tambah skenario atribut kualitas |
+| [f038598](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f0385987ac4c77d48c04c92e0cced9fb50ef5f42) | Ammar1234567-gif | Create T05-utility-tree-dan-prioritas.md |
+| [810306e](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/810306e254f0b543b91f7d7d533e45d80c12a430) | Ammar1234567-gif | [T05] Tambah folder diagram bab 2 |
+| [b5a8ee0](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b5a8ee02d1172b2d35c9cdc02f73884d47ff092e) | Ammar1234567-gif | Add files via upload |
+| [9a2be74](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/9a2be749e831edb2fbe6034b146d926a20bdd2c0) | Ammar1234567-gif | Delete diagram/bab-2-driver-arsitektur/README.md |
+| [8c24a4d](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8c24a4d099b0314384acc8c7db55af009dde6119) | Ammar1234567-gif | [T05] Perbaiki path gambar 2.1 |
+| [55e6c8d](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/55e6c8d0f0214f111673de66fe5f50cced22a46d) | Ammar1234567-gif | [T06] Tambah kendala, concern, dan driver |
+| [b67c220](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b67c22068f4961c1098cb88e51ba2063443445b1) | Ammar1234567-gif | [T10] Tambah gambar 4.1 diagram konteks |
+| [5dca79f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/5dca79f14ead563f5dea38ef56bc09f0a689ba73) | Ammar1234567-gif | [T10] Tambah diagram konteks |
+| [79253c2](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/79253c276b0159e20565f6ad3f225a774b612b92) | Ammar1234567-gif | [T11] Tambah gambar 4.3 use case |
+| [ca0b2ae](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/ca0b2ae1086886d20e13fc98dd83fe2bdd845860) | Ammar1234567-gif | [T11] Tambah use case diagram |
+| [f7ee537](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f7ee53742c1806bb04fd4660e4ac6979437e0a4b) | Ammar1234567-gif | [T01] tambah gambar 1.1 peta stakeholder |
+| [d96bc27](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/d96bc2791f726460cdb6a7d272b31c78932b186f) | Ammar1234567-gif | [T01] Tambah konteks dan stakeholder |
+| [6131034](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/61310345acd10fa59dfe0b1674322b527c92c276) | Ammar1234567-gif | Add files via upload |
+| [584f49b](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/584f49b14110d5a273d535e583c83bc83f165ca8) | Ammar1234567-gif | [T02] tambah lampiran bukti wawancara |
+| [e5c3f61](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/e5c3f6127ee684f7f2b7a99718e9b6b14534ecbd) | Ammar1234567-gif | [T02] tambah lampiran bukti wawancara |
+| [f50ef4f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f50ef4f3970fbeafb9dafeeba68cddc1be4d24d9) | Ammar1234567-gif | [T01] Tambah konteks dan stakeholder |
+| [91e2bca](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/91e2bcac6079386f294120eefabc1da8db1b9ce5) | Ammar1234567-gif | Update README.md |
+| [f1f031f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f1f031ff3cc04d6ab4b52a273d59720aaafc3355) | Ammar1234567-gif | Update README.md |
+| [8204f0f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8204f0f78376d63bf9e45afb8f1bb002e273eaa9) | Ammar1234567-gif | Update README.md |
+| [e7faaa2](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/e7faaa2a751ad32cd92503d78368c7bbd55632a8) | Ammar1234567-gif | Update README.md |
+| [08d2193](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/08d21934f38e0688b18fdac369b1441578b090f8) | Ammar1234567-gif | Update README.md |
+| [9e5fbe7](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/9e5fbe778df5da8ffac3900dd7f1fc298e3ed0f4) | Ammar1234567-gif | Update README.md |
+| [8e41952](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8e41952415fc570c8fdc7b3d013fba03ff501e7d) | Ammar1234567-gif | Update README.md |
+| [0920ab8](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/0920ab80361fda6f0709a5b270c04f9286095e5c) | Ammar1234567-gif | Update README.md |
+| [3ab5a0b](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/3ab5a0b6036ca0fa9309c2517002e713a10926bc) | Ammar1234567-gif | Update README.md |

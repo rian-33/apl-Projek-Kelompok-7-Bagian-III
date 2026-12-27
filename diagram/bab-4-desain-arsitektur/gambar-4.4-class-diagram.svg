@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040" font-family="Calibri, Carlito, 'Segoe UI', Arial, sans-serif">
+<title>Gambar 4.4 Class diagram</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="30" width="290" height="53" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M20 58H310" stroke="#000" stroke-width="1.2"/>
+<rect x="340" y="30" width="290" height="104" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M340 58H630" stroke="#000" stroke-width="1.2"/>
+<rect x="660" y="30" width="270" height="70" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M660 58H930" stroke="#000" stroke-width="1.2"/>
+<rect x="960" y="30" width="260" height="53" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M960 58H1220" stroke="#000" stroke-width="1.2"/>
+<rect x="1250" y="30" width="230" height="87" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1250 58H1480" stroke="#000" stroke-width="1.2"/>
+<rect x="20" y="300" width="290" height="103" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M20 344H310" stroke="#000" stroke-width="1.2"/>
+<rect x="340" y="300" width="230" height="120" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M340 344H570" stroke="#000" stroke-width="1.2"/>
+<rect x="600" y="300" width="250" height="120" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M600 344H850" stroke="#000" stroke-width="1.2"/>
+<rect x="880" y="300" width="220" height="86" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M880 344H1100" stroke="#000" stroke-width="1.2"/>
+<rect x="1125" y="300" width="180" height="86" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1125 344H1305" stroke="#000" stroke-width="1.2"/>
+<rect x="1325" y="300" width="165" height="86" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1325 344H1490" stroke="#000" stroke-width="1.2"/>
+<path d="M90 83 L90 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M84.0 289.0 L90 300 L96.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M360 134 L360 160 L230 160 L230 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M224.0 289.0 L230 300 L236.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M455 134 L455 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M449.0 289.0 L455 300 L461.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M680 100 L680 180 L270 180 L270 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M264.0 289.0 L270 300 L276.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M725 100 L725 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M719.0 289.0 L725 300 L731.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M790 100 L790 200 L990 200 L990 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M984.0 289.0 L990 300 L996.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M850 100 L850 180 L1215 180 L1215 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M1209.0 289.0 L1215 300 L1221.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M1090 83 L1090 140 L940 140 L940 250 L825 250 L825 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M819.0 289.0 L825 300 L831.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M1430 117 L1430 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M1424.0 289.0 L1430 300 L1436.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M1300 117 L1300 160 L530 160 L530 300" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M524.0 289.0 L530 300 L536.0 289.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<rect x="20" y="600" width="230" height="138" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M20 628H250" stroke="#000" stroke-width="1.2"/>
+<rect x="340" y="600" width="200" height="70" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M340 628H540" stroke="#000" stroke-width="1.2"/>
+<rect x="340" y="760" width="200" height="70" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M340 788H540" stroke="#000" stroke-width="1.2"/>
+<rect x="640" y="600" width="250" height="163" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M640 628H890" stroke="#000" stroke-width="1.2"/>
+<path d="M640 704H890" stroke="#000" stroke-width="1.2"/>
+<rect x="1250" y="600" width="230" height="87" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1250 628H1480" stroke="#000" stroke-width="1.2"/>
+<rect x="1000" y="610" width="200" height="87" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1000 638H1200" stroke="#000" stroke-width="1.2"/>
+<rect x="850" y="830" width="130" height="28" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<rect x="1035" y="830" width="130" height="28" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<rect x="1220" y="830" width="130" height="28" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M915 830 L915 780 L1100 780 L1100 697" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M1100 697 L1108.0 711.0 L1092.0 711.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1285 830 L1285 780 L1100 780 L1100 697" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M1100 697 L1108.0 711.0 L1092.0 711.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M1100 830 L1100 697" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M1100 697 L1108.0 711.0 L1092.0 711.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M890 640 L1000 640" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M989.0 646.0 L1000 640 L989.0 634.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M890 640 L899.0 634.0 L908.0 640.0 L899.0 646.0Z" fill="#000"/>
+<path d="M640 680 L600 680 L600 560 L200 560 L200 600" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M765 763 L765 900 L1365 900 L1365 687" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M540 792 L570 792 L570 940 L1450 940 L1450 687" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M20 1010 L80 1010" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M69.0 1016.0 L80 1010 L69.0 1004.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M290 1010 L350 1010" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M350 1010 L336.0 1018.0 L336.0 1002.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M470 1010 L530 1010" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M519.0 1016.0 L530 1010 L519.0 1004.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M470 1010 L479.0 1004.0 L488.0 1010.0 L479.0 1016.0Z" fill="#000"/>
+<path d="M660 1010 L720 1010" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="165.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananKetersediaan</text>
+<text x="28" y="76" text-anchor="start" font-size="13">+ cariKetersediaan(tanggal): List&lt;SlotJadwal&gt;</text>
+<text x="485.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananKebijakan</text>
+<text x="348" y="76" text-anchor="start" font-size="13">+ aturJadwal(slot)</text>
+<text x="348" y="93" text-anchor="start" font-size="13">+ aturHakAkses(hak)</text>
+<text x="348" y="110" text-anchor="start" font-size="13">+ simpanAturan(aturan)</text>
+<text x="348" y="127" text-anchor="start" font-size="13">+ lihatAturan()</text>
+<text x="795.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananPeminjaman</text>
+<text x="668" y="76" text-anchor="start" font-size="13">+ ajukan(permohonan): Hasil</text>
+<text x="668" y="93" text-anchor="start" font-size="13">+ putuskan(id, keputusan)</text>
+<text x="1090.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananStatus</text>
+<text x="968" y="76" text-anchor="start" font-size="13">+ ambilStatus(nim): List&lt;Permohonan&gt;</text>
+<text x="1365.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananAutentikasi</text>
+<text x="1258" y="76" text-anchor="start" font-size="13">+ masuk(token): Pengguna</text>
+<text x="1258" y="93" text-anchor="start" font-size="13">+ periksaAkses(</text>
+<text x="1258" y="110" text-anchor="start" font-size="13">      pengguna, tindakan): Boolean</text>
+<text x="165.0" y="317" text-anchor="middle" font-size="13">«interface»</text>
+<text x="165.0" y="335" text-anchor="middle" font-size="15" font-weight="700">JadwalRepository</text>
+<text x="28" y="362" text-anchor="start" font-size="13">+ cariByTanggal(tanggal): List&lt;SlotJadwal&gt;</text>
+<text x="28" y="379" text-anchor="start" font-size="13">+ simpanJikaKosong(slot): Boolean</text>
+<text x="28" y="396" text-anchor="start" font-size="13">+ lepaskan(slot)</text>
+<text x="455.0" y="317" text-anchor="middle" font-size="13">«interface»</text>
+<text x="455.0" y="335" text-anchor="middle" font-size="15" font-weight="700">KebijakanRepository</text>
+<text x="348" y="362" text-anchor="start" font-size="13">+ cariHakAkses(peran)</text>
+<text x="348" y="379" text-anchor="start" font-size="13">+ simpanHakAkses(hak)</text>
+<text x="348" y="396" text-anchor="start" font-size="13">+ cariAturan()</text>
+<text x="348" y="413" text-anchor="start" font-size="13">+ simpanAturan(aturan)</text>
+<text x="725.0" y="317" text-anchor="middle" font-size="13">«interface»</text>
+<text x="725.0" y="335" text-anchor="middle" font-size="15" font-weight="700">PermohonanRepository</text>
+<text x="608" y="362" text-anchor="start" font-size="13">+ simpan(p)</text>
+<text x="608" y="379" text-anchor="start" font-size="13">+ cariById(id): Permohonan</text>
+<text x="608" y="396" text-anchor="start" font-size="13">+ cariByNim(nim): List&lt;Permohonan&gt;</text>
+<text x="608" y="413" text-anchor="start" font-size="13">+ perbarui(p)</text>
+<text x="990.0" y="317" text-anchor="middle" font-size="13">«interface»</text>
+<text x="990.0" y="335" text-anchor="middle" font-size="15" font-weight="700">AuditRepository</text>
+<text x="888" y="362" text-anchor="start" font-size="13">+ catat(pelaku,</text>
+<text x="888" y="379" text-anchor="start" font-size="13">      tindakan, hasil)</text>
+<text x="1215.0" y="317" text-anchor="middle" font-size="13">«interface»</text>
+<text x="1215.0" y="335" text-anchor="middle" font-size="15" font-weight="700">PengirimNotifikasi</text>
+<text x="1133" y="362" text-anchor="start" font-size="13">+ kirim(nim, pesan):</text>
+<text x="1133" y="379" text-anchor="start" font-size="13">      Boolean</text>
+<text x="1407.5" y="317" text-anchor="middle" font-size="13">«interface»</text>
+<text x="1407.5" y="335" text-anchor="middle" font-size="15" font-weight="700">PenyediaIdentitas</text>
+<text x="1333" y="362" text-anchor="start" font-size="13">+ verifikasi(token):</text>
+<text x="1333" y="379" text-anchor="start" font-size="13">      Pengguna</text>
+<text x="135.0" y="619" text-anchor="middle" font-size="15" font-weight="700">SlotJadwal</text>
+<text x="28" y="646" text-anchor="start" font-size="13">- id</text>
+<text x="28" y="663" text-anchor="start" font-size="13">- ruangan</text>
+<text x="28" y="680" text-anchor="start" font-size="13">- tanggal</text>
+<text x="28" y="697" text-anchor="start" font-size="13">- jamMulai</text>
+<text x="28" y="714" text-anchor="start" font-size="13">- jamSelesai</text>
+<text x="28" y="731" text-anchor="start" font-size="13">- terpakai: Boolean</text>
+<text x="440.0" y="619" text-anchor="middle" font-size="15" font-weight="700">AturanPenggunaan</text>
+<text x="348" y="646" text-anchor="start" font-size="13">- id</text>
+<text x="348" y="663" text-anchor="start" font-size="13">- isi</text>
+<text x="440.0" y="779" text-anchor="middle" font-size="15" font-weight="700">HakAkses</text>
+<text x="348" y="806" text-anchor="start" font-size="13">- peran</text>
+<text x="348" y="823" text-anchor="start" font-size="13">- tindakan</text>
+<text x="765.0" y="619" text-anchor="middle" font-size="15" font-weight="700">Permohonan</text>
+<text x="648" y="646" text-anchor="start" font-size="13">- id</text>
+<text x="648" y="663" text-anchor="start" font-size="13">- keperluan</text>
+<text x="648" y="680" text-anchor="start" font-size="13">- alasan</text>
+<text x="648" y="697" text-anchor="start" font-size="13">- status: StatusPermohonan</text>
+<text x="648" y="722" text-anchor="start" font-size="13">+ setujui()</text>
+<text x="648" y="739" text-anchor="start" font-size="13">+ tolak(alasan)</text>
+<text x="648" y="756" text-anchor="start" font-size="13">+ labelStatus(): String</text>
+<text x="1365.0" y="619" text-anchor="middle" font-size="15" font-weight="700">Pengguna</text>
+<text x="1258" y="646" text-anchor="start" font-size="13">- nim</text>
+<text x="1258" y="663" text-anchor="start" font-size="13">- nama</text>
+<text x="1258" y="680" text-anchor="start" font-size="13">- peran</text>
+<text x="1100.0" y="629" text-anchor="middle" font-size="15" font-weight="700" font-style="italic">StatusPermohonan</text>
+<text x="1008" y="656" text-anchor="start" font-size="13">+ setujui(p)</text>
+<text x="1008" y="673" text-anchor="start" font-size="13">+ tolak(p, alasan)</text>
+<text x="1008" y="690" text-anchor="start" font-size="13">+ label(): String</text>
+<text x="915.0" y="849" text-anchor="middle" font-size="15" font-weight="700">Menunggu</text>
+<text x="1100.0" y="849" text-anchor="middle" font-size="15" font-weight="700">Diterima</text>
+<text x="1285.0" y="849" text-anchor="middle" font-size="15" font-weight="700">Ditolak</text>
+<text x="905" y="632" text-anchor="start" font-size="13">status</text>
+<text x="626" y="672" text-anchor="middle" font-size="14">*</text>
+<text x="212" y="592" text-anchor="middle" font-size="14">1</text>
+<text x="400" y="552" text-anchor="middle" font-size="13">memakai slot</text>
+<text x="778" y="780" text-anchor="middle" font-size="14">*</text>
+<text x="1352" y="704" text-anchor="middle" font-size="14">1</text>
+<text x="1000" y="892" text-anchor="middle" font-size="13">diajukan oleh Pengguna</text>
+<text x="1000" y="958" text-anchor="middle" font-size="13">peran pengguna menentukan HakAkses</text>
+<text x="90" y="1015" text-anchor="start" font-size="15">memakai (dependensi)</text>
+<text x="360" y="1015" text-anchor="start" font-size="15">pewarisan</text>
+<text x="540" y="1015" text-anchor="start" font-size="15">komposisi</text>
+<text x="730" y="1015" text-anchor="start" font-size="15">asosiasi</text>
+</svg>

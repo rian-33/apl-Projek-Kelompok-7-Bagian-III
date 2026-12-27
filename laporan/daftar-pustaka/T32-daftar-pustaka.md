@@ -22,3 +22,5 @@ Nomor mengikuti urutan kemunculan di laporan. Sumber baru dari anggota lain dita
 [7] R. Kazman, M. Klein, and P. Clements, “ATAM: Method for architecture evaluation,” Software Eng. Inst., Carnegie Mellon Univ., Pittsburgh, PA, USA, Tech. Rep. CMU/SEI-2000-TR-004, Aug. 2000.
 
 [8] M. Nygard, “Documenting architecture decisions,” Cognitect Blog, Nov. 15, 2011. [Online]. Available: https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+
+[9] P. B. Kruchten, “The 4+1 view model of architecture,” _IEEE Software_, vol. 12, no. 6, pp. 42–50, Nov. 1995.
