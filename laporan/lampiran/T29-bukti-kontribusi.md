@@ -7,7 +7,7 @@
 
 Repository: https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III
 
-Data diambil dari `git log` sampai commit `c550156`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
+Data diambil dari `git log` sampai commit `8dd034e`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
 
 ## Anggota dan akun
 
@@ -15,9 +15,9 @@ Data diambil dari `git log` sampai commit `c550156`, 27 Desember 2026. Commit pe
 |---|---|---|---:|---|
 | Muh. Ammar Samkhan | 13020240112 | Ammar1234567-gif | 30 | T01–T06, T10, T11 |
 | Rendi Pratama | 13020240184 | RenDY-16 | 10 | T07–T09, T19–T21, T30, T32 |
-| Muhammad Adrian | 13020240262 | rian-33 | 21 | T12, T16–T18, T22–T25 |
-| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 20 | T13–T15, T26–T29, T31 |
-| **Jumlah** | | | **81** | 32 tugas |
+| Muhammad Adrian | 13020240262 | rian-33 | 23 | T12, T16–T18, T22–T25 |
+| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 27 | T13–T15, T26–T29, T31 |
+| **Jumlah** | | | **90** | 32 tugas |
 
 Muhammad Adrian memakai akun rian-33, pemilik repository. T30 dan T32 milik Rendi sudah diunggah, tetapi masih berstatus Tunda di README.
 
@@ -106,3 +106,12 @@ Muhammad Adrian memakai akun rian-33, pemilik repository. T30 dan T32 milik Rend
 | [e4014c5](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/e4014c5c2023c076b628e123bc5ace89bf229c8d) | rian-33 | Update README.md |
 | [a89b6a3](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a89b6a366d00635d2d54a682c96ed4227b540106) | Fhmii-png | [T31] Tambah bukti pada setiap ADR |
 | [c550156](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c550156a7fbba22413f9251ba25f2c5e4f0434a2) | Fhmii-png | [T26] Lengkapi tindak lanjut risiko |
+| [f85a4fe](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f85a4fed36bc2afc26707c127ccc7567dd6eb4fb) | Fhmii-png | [T29] Perbarui tautan commit setelah riwayat main berubah |
+| [93b75c0](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/93b75c09a3990fd7ab9ee3e06535c8c56213f828) | Fhmii-png | [T29] Tandai bukti kontribusi selesai |
+| [0c607d6](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/0c607d6684b0eeba4a282262961d4ee4c63ea1cc) | rian-33 | Update class information from C3 to C4 |
+| [4b1edce](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/4b1edce95ecfff73b82abf0d409244d17825b359) | rian-33 | Segarkan data contributor repository |
+| [6bd8a78](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/6bd8a78aeb146c8b2dcb68a2896bf8b0eacb9080) | Fhmii-png | [T31] Ganti ADR dengan versi asli kelompok |
+| [5e6790b](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/5e6790bdf4478e02c9584e1c6604d7d49e8f6464) | Fhmii-png | [T28] Tambah hasil uji pertama QA-02 |
+| [a212448](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a2124486adba09896455212330893f99fc6a6fb1) | Fhmii-png | [T26] Lengkapi risiko dan trade-off dari draf |
+| [f9dba07](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f9dba0746a52a4fb17aa85db0b48b1eed9f8d6b2) | Fhmii-png | [T27] Tambah iterasi dan rujukan risiko |
+| [8dd034e](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8dd034e8f2a839e63886afaf87ab344c510e16a4) | Fhmii-png | [T13] Sesuaikan uraian kegagalan dengan ADR |
