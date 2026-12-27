@@ -1,0 +1,475 @@
+{
+ "mulai_utc": "2026-12-27T06:13:05+00:00",
+ "mode": "kunci",
+ "pengajuan_per_putaran": 100,
+ "server": {
+  "version": "11.4.8-MariaDB",
+  "version_compile_os": "linux-systemd",
+  "thread_handling": "one-thread-per-connection",
+  "thread_pool_size": "4",
+  "tx_isolation": "REPEATABLE-READ",
+  "innodb_flush_log_at_trx_commit": "1",
+  "max_connections": "151",
+  "innodb_lock_wait_timeout": "3"
+ },
+ "klien": {
+  "python": "3.13.18",
+  "os": "Linux",
+  "pymysql": "1.2.4"
+ },
+ "ringkasan": {
+  "putaran": 40,
+  "putaran_bentrok": 0,
+  "putaran_sesuai_target": 40,
+  "putaran_dengan_batas_tunggu": 0,
+  "tersimpan_terbanyak_per_slot": 1,
+  "galat_lain": 0,
+  "waktu_pengajuan_detik": {
+   "median": 0.0276,
+   "p95": 0.0414,
+   "terlama": 0.0528
+  }
+ },
+ "rincian": [
+  {
+   "putaran": 1,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0429
+  },
+  {
+   "putaran": 2,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0433
+  },
+  {
+   "putaran": 3,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0418
+  },
+  {
+   "putaran": 4,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0328
+  },
+  {
+   "putaran": 5,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0492
+  },
+  {
+   "putaran": 6,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0392
+  },
+  {
+   "putaran": 7,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0488
+  },
+  {
+   "putaran": 8,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0469
+  },
+  {
+   "putaran": 9,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0417
+  },
+  {
+   "putaran": 10,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0458
+  },
+  {
+   "putaran": 11,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0446
+  },
+  {
+   "putaran": 12,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0438
+  },
+  {
+   "putaran": 13,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0424
+  },
+  {
+   "putaran": 14,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.041
+  },
+  {
+   "putaran": 15,
+   "hasil": {
+    "diterima": 1,
+    "ditolak": 99
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0461
+  },
+  {
+   "putaran": 16,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0382
+  },
+  {
+   "putaran": 17,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0426
+  },
+  {
+   "putaran": 18,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0408
+  },
+  {
+   "putaran": 19,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0425
+  },
+  {
+   "putaran": 20,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0493
+  },
+  {
+   "putaran": 21,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0452
+  },
+  {
+   "putaran": 22,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0474
+  },
+  {
+   "putaran": 23,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0427
+  },
+  {
+   "putaran": 24,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0457
+  },
+  {
+   "putaran": 25,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0528
+  },
+  {
+   "putaran": 26,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0483
+  },
+  {
+   "putaran": 27,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0395
+  },
+  {
+   "putaran": 28,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0418
+  },
+  {
+   "putaran": 29,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.042
+  },
+  {
+   "putaran": 30,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0437
+  },
+  {
+   "putaran": 31,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0407
+  },
+  {
+   "putaran": 32,
+   "hasil": {
+    "diterima": 1,
+    "ditolak": 99
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0423
+  },
+  {
+   "putaran": 33,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0415
+  },
+  {
+   "putaran": 34,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.045
+  },
+  {
+   "putaran": 35,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0442
+  },
+  {
+   "putaran": 36,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0365
+  },
+  {
+   "putaran": 37,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0379
+  },
+  {
+   "putaran": 38,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0428
+  },
+  {
+   "putaran": 39,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0505
+  },
+  {
+   "putaran": 40,
+   "hasil": {
+    "ditolak": 99,
+    "diterima": 1
+   },
+   "tersimpan": 1,
+   "bentrok": false,
+   "sesuai_target": true,
+   "terlama_detik": 0.0395
+  }
+ ]
+}

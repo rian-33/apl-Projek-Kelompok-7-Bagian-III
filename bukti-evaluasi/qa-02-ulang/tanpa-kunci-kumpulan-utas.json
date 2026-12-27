@@ -1,0 +1,248 @@
+{
+ "mulai_utc": "2026-12-27T06:14:06+00:00",
+ "mode": "tanpa",
+ "pengajuan_per_putaran": 100,
+ "server": {
+  "version": "11.4.8-MariaDB",
+  "version_compile_os": "linux-systemd",
+  "thread_handling": "pool-of-threads",
+  "thread_pool_size": "4",
+  "tx_isolation": "REPEATABLE-READ",
+  "innodb_flush_log_at_trx_commit": "1",
+  "max_connections": "151",
+  "innodb_lock_wait_timeout": "3"
+ },
+ "klien": {
+  "python": "3.13.18",
+  "os": "Linux",
+  "pymysql": "1.2.4"
+ },
+ "ringkasan": {
+  "putaran": 20,
+  "putaran_bentrok": 20,
+  "putaran_sesuai_target": 0,
+  "putaran_dengan_batas_tunggu": 0,
+  "tersimpan_terbanyak_per_slot": 100,
+  "galat_lain": 0,
+  "waktu_pengajuan_detik": {
+   "median": 0.042,
+   "p95": 0.0739,
+   "terlama": 0.0922
+  }
+ },
+ "rincian": [
+  {
+   "putaran": 1,
+   "hasil": {
+    "diterima": 84,
+    "ditolak": 16
+   },
+   "tersimpan": 84,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0721
+  },
+  {
+   "putaran": 2,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0777
+  },
+  {
+   "putaran": 3,
+   "hasil": {
+    "diterima": 65,
+    "ditolak": 35
+   },
+   "tersimpan": 65,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0606
+  },
+  {
+   "putaran": 4,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0922
+  },
+  {
+   "putaran": 5,
+   "hasil": {
+    "diterima": 67,
+    "ditolak": 33
+   },
+   "tersimpan": 67,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0721
+  },
+  {
+   "putaran": 6,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0822
+  },
+  {
+   "putaran": 7,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.077
+  },
+  {
+   "putaran": 8,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0745
+  },
+  {
+   "putaran": 9,
+   "hasil": {
+    "diterima": 95,
+    "ditolak": 5
+   },
+   "tersimpan": 95,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0813
+  },
+  {
+   "putaran": 10,
+   "hasil": {
+    "diterima": 82,
+    "ditolak": 18
+   },
+   "tersimpan": 82,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.085
+  },
+  {
+   "putaran": 11,
+   "hasil": {
+    "diterima": 57,
+    "ditolak": 43
+   },
+   "tersimpan": 57,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0524
+  },
+  {
+   "putaran": 12,
+   "hasil": {
+    "diterima": 89,
+    "ditolak": 11
+   },
+   "tersimpan": 89,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0778
+  },
+  {
+   "putaran": 13,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0751
+  },
+  {
+   "putaran": 14,
+   "hasil": {
+    "ditolak": 67,
+    "diterima": 33
+   },
+   "tersimpan": 33,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0425
+  },
+  {
+   "putaran": 15,
+   "hasil": {
+    "diterima": 100
+   },
+   "tersimpan": 100,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0794
+  },
+  {
+   "putaran": 16,
+   "hasil": {
+    "diterima": 91,
+    "ditolak": 9
+   },
+   "tersimpan": 91,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0825
+  },
+  {
+   "putaran": 17,
+   "hasil": {
+    "ditolak": 52,
+    "diterima": 48
+   },
+   "tersimpan": 48,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0588
+  },
+  {
+   "putaran": 18,
+   "hasil": {
+    "ditolak": 44,
+    "diterima": 56
+   },
+   "tersimpan": 56,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0524
+  },
+  {
+   "putaran": 19,
+   "hasil": {
+    "diterima": 99,
+    "ditolak": 1
+   },
+   "tersimpan": 99,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0811
+  },
+  {
+   "putaran": 20,
+   "hasil": {
+    "diterima": 98,
+    "ditolak": 2
+   },
+   "tersimpan": 98,
+   "bentrok": true,
+   "sesuai_target": false,
+   "terlama_detik": 0.0755
+  }
+ ]
+}
