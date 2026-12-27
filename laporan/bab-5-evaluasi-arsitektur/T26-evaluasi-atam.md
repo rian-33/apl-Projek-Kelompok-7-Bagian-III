@@ -44,7 +44,7 @@ Evaluasi ini juga menemukan empat hal yang belum diberi ID, karena mungkin sudah
 
 | Skenario | Target | Keputusan | Hasil analisis | Jenis bukti | Status |
 |---|---|---|---|---|---|
-| QA-02 | 1 diterima, 99 ditolak, 0 bentrok | ADR-003 | 0 bentrok pada 120 putaran prototipe (Tabel 5.4). Target 100 pengajuan lewat REST API belum diuji. | Pengukuran prototipe | Sebagian |
+| QA-02 | 1 diterima, 99 ditolak, 0 bentrok | ADR-003 | Target tercapai pada 240 putaran uji ulang prototipe, dan uji pertama juga tanpa bentrok (Tabel 5.4). Uji lewat REST API belum dilakukan. | Pengukuran prototipe | Sebagian |
 | QA-01 | 95% permintaan tampil dalam maksimal 2 detik | ADR-002 | Indeks membatasi data yang dibaca. Waktu tampil belum diukur. | Penalaran desain | Sebagian |
 | QA-03 | Status terlihat maksimal 1 menit | ADR-004 | Paling lama sekitar 32 detik, yaitu jeda _polling_ 30 detik ditambah waktu tampil. Waktu tampil 2 detik diasumsikan sama dengan target QA-01. | Perhitungan | Sebagian |
 
