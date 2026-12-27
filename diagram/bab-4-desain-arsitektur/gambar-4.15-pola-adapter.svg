@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" font-family="Calibri, Carlito, 'Segoe UI', Arial, sans-serif">
+<title>Gambar 4.15 Pola Adapter</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="60" y="30" width="380" height="53" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M60 58H440" stroke="#000" stroke-width="1.2"/>
+<rect x="60" y="150" width="380" height="69" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M60 194H440" stroke="#000" stroke-width="1.2"/>
+<rect x="60" y="300" width="380" height="53" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M60 328H440" stroke="#000" stroke-width="1.2"/>
+<rect x="130" y="430" width="240" height="50" fill="#fff" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M250 83 L250 150" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M244.0 139.0 L250 150 L256.0 139.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M250 300 L250 219" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M250 219 L258.0 233.0 L242.0 233.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M250 353 L250 430" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M244.0 419.0 L250 430 L256.0 419.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<rect x="600" y="30" width="380" height="53" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M600 58H980" stroke="#000" stroke-width="1.2"/>
+<rect x="600" y="150" width="380" height="69" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M600 194H980" stroke="#000" stroke-width="1.2"/>
+<rect x="600" y="300" width="380" height="53" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M600 328H980" stroke="#000" stroke-width="1.2"/>
+<rect x="670" y="430" width="240" height="50" fill="#fff" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M790 83 L790 150" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M784.0 139.0 L790 150 L796.0 139.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M790 300 L790 219" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M790 219 L798.0 233.0 L782.0 233.0Z" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<path d="M790 353 L790 430" fill="none" stroke="#000" stroke-width="1.4" stroke-dasharray="7 5"/>
+<path d="M784.0 419.0 L790 430 L796.0 419.0" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="250.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananAutentikasi</text>
+<text x="68" y="76" text-anchor="start" font-size="13">+ masuk(token): Pengguna</text>
+<text x="250.0" y="167" text-anchor="middle" font-size="13">«interface»</text>
+<text x="250.0" y="185" text-anchor="middle" font-size="15" font-weight="700">PenyediaIdentitas</text>
+<text x="68" y="212" text-anchor="start" font-size="13">+ verifikasi(token): Pengguna</text>
+<text x="250.0" y="319" text-anchor="middle" font-size="15" font-weight="700">AdapterSiakadSso</text>
+<text x="68" y="346" text-anchor="start" font-size="13">+ verifikasi(token): Pengguna</text>
+<text x="250.0" y="460.0" text-anchor="middle" font-size="15">SIAKAD/SSO</text>
+<text x="790.0" y="49" text-anchor="middle" font-size="15" font-weight="700">LayananPeminjaman</text>
+<text x="608" y="76" text-anchor="start" font-size="13">+ ajukan(permohonan): Hasil</text>
+<text x="790.0" y="167" text-anchor="middle" font-size="13">«interface»</text>
+<text x="790.0" y="185" text-anchor="middle" font-size="15" font-weight="700">PengirimNotifikasi</text>
+<text x="608" y="212" text-anchor="start" font-size="13">+ kirim(nim, pesan): Boolean</text>
+<text x="790.0" y="319" text-anchor="middle" font-size="15" font-weight="700">AdapterGatewayNotifikasi</text>
+<text x="608" y="346" text-anchor="start" font-size="13">+ kirim(nim, pesan): Boolean</text>
+<text x="790.0" y="460.0" text-anchor="middle" font-size="15">Gateway notifikasi</text>
+</svg>
