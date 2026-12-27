@@ -6,11 +6,11 @@
 
 | Keterangan | Isi |
 |---|---|
-| Kelompok | 07 |
-| Kelas | Belum ditetapkan |
-| Judul proyek / layanan inti | Belum ditetapkan |
-| Dosen pengampu | Belum ditetapkan |
-| Program studi / fakultas | Belum ditetapkan |
+| Kelompok | 07-Bagian III |
+| Kelas | C2 & C3 |
+| Judul proyek / layanan inti | Perancangan Arsitektur Layanan Smart Campus UMI |
+| Dosen pengampu | Mardiyyah Hasnawi, S.Kom., M.T., MTA |
+| Program studi / fakultas | Teknik Informatika|
 | Repository | Repository proyek ini |
 | Pembaruan pembagian tugas | 26 Desember 2026 |
 | Verifikator | Muh. Ammar Samkhan |
