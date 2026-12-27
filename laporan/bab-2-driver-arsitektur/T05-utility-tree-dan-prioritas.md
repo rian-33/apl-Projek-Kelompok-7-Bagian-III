@@ -6,7 +6,7 @@
 
 ## 2.2 Utility tree
 
-![Gambar 2.1](gambar/gambar-2-1-utility-tree.png)
+![Gambar 2.1](../../diagram/bab-2-driver-arsitektur/gambar-2.1-utility-tree.png)
 
 **Gambar 2.1** Utility tree • QA-01 s.d. QA-03 • (kepentingan bisnis, kesulitan teknis): H = tinggi, M = sedang, L = rendah.
 
