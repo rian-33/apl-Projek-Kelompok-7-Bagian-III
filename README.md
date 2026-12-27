@@ -85,7 +85,7 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 | T02 | Bukti observasi / wawancara | Lampiran B | [T02-bukti-wawancara.md](laporan/lampiran/T02-bukti-wawancara.md) dan folder[bukti-data/](bukti-data/) | Selesai |
 | T03 | Kebutuhan fungsional | BAB II, §2.1 | [T03-kebutuhan-fungsional.md](laporan/bab-2-driver-arsitektur/T03-kebutuhan-fungsional.md) | Selesai |
 | T04 | Skenario atribut kualitas | BAB II, §2.2 | [T04-skenario-atribut-kualitas.md](laporan/bab-2-driver-arsitektur/T04-skenario-atribut-kualitas.md) | Selesai |
-| T05 | Utility tree dan prioritas | BAB II, §2.2, Gambar 2.1 | `T05-utility-tree-dan-prioritas.md` | Tunda |
+| T05 | Utility tree dan prioritas | BAB II, §2.2, Gambar 2.1 | [T05-utility-tree-dan-prioritas.md](laporan/bab-2-driver-arsitektur/T05-utility-tree-dan-prioritas.md) | Selesai |
 | T06 | Kendala, concern, dan driver | BAB II, §2.3–2.5 | `T06-kendala-concern-driver.md` | Tunda |
 | T10 | Diagram konteks | BAB IV, §4.1.1, Gambar 4.1 | `T10-diagram-konteks.md` | Tunda |
 | T11 | Use case diagram | BAB IV, §4.1.4, Gambar 4.3 | `T11-use-case-diagram.md` | Tunda |
