@@ -13,7 +13,7 @@ Gambar 4.7 menunjukkan mahasiswa mengajukan peminjaman. Prasyaratnya, mahasiswa 
 
 Kegagalan ditangani sebagai berikut.
 
-- **Tidak punya hak akses:** `periksaAkses()` menghasilkan `false`. Proses berhenti sebelum transaksi dimulai (tidak digambar).
+- **Tidak punya hak akses:** `periksaAkses()` menghasilkan `false`. Proses berhenti sebelum transaksi dimulai, dan percobaannya dicatat tersendiri lewat AuditRepository (ADR-006, tidak digambar).
 - **Slot terisi:** `simpanJikaKosong()` menghasilkan `false`. Transaksi dibatalkan dan permohonan tidak disimpan.
 - **Batas tunggu kunci 3 detik terlewati:** transaksi dibatalkan dan mahasiswa diminta mencoba lagi. Kondisi ini dilaporkan sebagai galat karena slot belum tentu terisi (tidak digambar). Nilai 3 detik masih usulan (ADR-003).
-- **Notifikasi gagal:** `kirim()` menghasilkan `false`. Permohonan tetap tersimpan, dan mahasiswa dapat melihatnya di halaman status.
+- **Notifikasi gagal:** `kirim()` menghasilkan `false`. Kegagalannya dicatat (ADR-005), permohonan tetap tersimpan, dan mahasiswa dapat melihatnya di halaman status.
