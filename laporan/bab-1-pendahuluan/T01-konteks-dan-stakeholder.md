@@ -8,7 +8,7 @@ Layanan Peminjaman Ruang Laboratorium FIKOM UMI berada di bawah subsistem Layana
 
 **Dampak:** mahasiswa bergantung pada laboran, dan ada potensi benturan jadwal penggunaan laboratorium.
 
-**Bukti:** wawancara mahasiswa (R1) dan asisten laboratorium (R2), lihat [T02](T02-bukti-wawancara.md).
+**Bukti:** wawancara mahasiswa (R1) dan asisten laboratorium (R2), lihat [T02](../lampiran/T02-bukti-wawancara.md).
 
 ## 1.2 Tujuan desain dan jenis proyek (Design Purpose)
 
