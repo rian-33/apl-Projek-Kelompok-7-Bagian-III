@@ -7,7 +7,7 @@
 
 Repository: https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III
 
-Data diambil dari `git log` sampai commit `8dd034e`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
+Data diambil dari `git log` sampai commit `948dab6`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
 
 ## Anggota dan akun
 
@@ -16,8 +16,8 @@ Data diambil dari `git log` sampai commit `8dd034e`, 27 Desember 2026. Commit pe
 | Muh. Ammar Samkhan | 13020240112 | Ammar1234567-gif | 30 | T01–T06, T10, T11 |
 | Rendi Pratama | 13020240184 | RenDY-16 | 10 | T07–T09, T19–T21, T30, T32 |
 | Muhammad Adrian | 13020240262 | rian-33 | 23 | T12, T16–T18, T22–T25 |
-| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 27 | T13–T15, T26–T29, T31 |
-| **Jumlah** | | | **90** | 32 tugas |
+| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 30 | T13–T15, T26–T29, T31 |
+| **Jumlah** | | | **93** | 32 tugas |
 
 Muhammad Adrian memakai akun rian-33, pemilik repository. T30 dan T32 milik Rendi sudah diunggah, tetapi masih berstatus Tunda di README.
 
@@ -115,3 +115,6 @@ Muhammad Adrian memakai akun rian-33, pemilik repository. T30 dan T32 milik Rend
 | [a212448](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a2124486adba09896455212330893f99fc6a6fb1) | Fhmii-png | [T26] Lengkapi risiko dan trade-off dari draf |
 | [f9dba07](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f9dba0746a52a4fb17aa85db0b48b1eed9f8d6b2) | Fhmii-png | [T27] Tambah iterasi dan rujukan risiko |
 | [8dd034e](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8dd034e8f2a839e63886afaf87ab344c510e16a4) | Fhmii-png | [T13] Sesuaikan uraian kegagalan dengan ADR |
+| [a87649f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a87649fba69e3b550d9e0f016726414f5621d7b3) | Fhmii-png | [T29] Perbarui daftar commit |
+| [a9da554](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a9da55447990880d0d6fe3faceea325ea7e39cb1) | Fhmii-png | [T31] Tandai ADR disetujui dan selesai |
+| [948dab6](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/948dab6e19ba31274311933b010011ae8bacbb55) | Fhmii-png | [T26] Tandai evaluasi ATAM selesai |
