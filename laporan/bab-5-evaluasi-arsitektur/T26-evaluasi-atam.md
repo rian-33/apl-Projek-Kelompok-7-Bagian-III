@@ -27,18 +27,18 @@ Evaluasi ini berupa telaah dokumen terhadap BAB II sampai BAB IV dan ADR. Tinjau
 | ID | Risiko | Driver | ADR | Tindak lanjut |
 |---|---|---|---|---|
 | RS-01 | Pengajuan yang antre menghabiskan utas server | QA-02, QA-01, CRN-02 | ADR-003 | Uji lewat REST API dan tentukan pengaturan utas |
-| RS-02 | Belum terdokumentasi di repository | – | – | Dilengkapi dari draf Rendi |
 | RS-03 | Pengguna tidak dapat masuk saat SSO mati | QA-04* | ADR-005 | Tentukan cara masuk saat SSO mati, konfirmasi A-02 |
-| RS-04 | Belum terdokumentasi di repository | – | – | Dilengkapi dari draf Rendi |
 | RS-05 | Tahap persetujuan baru masih memerlukan perubahan kode | QA-05* | ADR-006 | Putuskan apakah tahap persetujuan disimpan sebagai data |
 | RS-06 | Satu server aplikasi dan satu server basis data menjadi titik kegagalan tunggal (Gambar 4.10) | CRN-03, QA-06* | ADR-001 | Rancang pemantauan, pencadangan, dan pemulihan |
 
-Evaluasi ini juga menemukan empat hal yang belum diberi ID, karena mungkin sudah tercakup dalam RS-02 atau RS-04.
+RS-02 dan RS-04 tidak dimuat karena uraiannya hanya ada pada draf laporan dan belum tersedia di repository. Kedua nomor itu tidak dipakai untuk risiko lain. Evaluasi ini juga menemukan empat hal berikut, yang belum diberi ID karena mungkin sudah tercakup di sana.
 
-- Permohonan yang tidak diputuskan menahan slot tanpa batas waktu (Gambar 4.9).
-- Permohonan yang sudah diperiksa laboran tidak dapat dibedakan dari yang belum, karena keduanya berstatus Menunggu (Gambar 4.8).
-- Kewenangan Kepala Laboratorium (A-01) belum dikonfirmasi, padahal menentukan data hak akses.
-- Aturan peminjaman (UC-04) belum memiliki skenario uji (CRN-04).
+| Temuan | Dasar | Tindak lanjut |
+|---|---|---|
+| Permohonan yang tidak diputuskan menahan slot tanpa batas waktu | Gambar 4.9, ADR-004 | Tentukan batas waktu status Menunggu |
+| Permohonan yang sudah diperiksa laboran tidak dapat dibedakan dari yang belum | Gambar 4.8, Tabel 3.19 | Tambahkan penanda pemeriksaan atau status baru |
+| Kewenangan Kepala Laboratorium belum dikonfirmasi, padahal menentukan data hak akses | A-01, ADR-006 | Konfirmasi kepada Kepala Laboratorium |
+| Aturan peminjaman (UC-04) belum memiliki skenario uji | CRN-04 | Susun skenario setelah isi aturan ditetapkan |
 
 **Tabel 5.3** Analisis skenario kualitas
 
