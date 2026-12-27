@@ -100,8 +100,8 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 | T19 | Blueprint arsitektur | BAB IV, §4.1.2, Gambar 4.2 | [T19-blueprint.md](laporan/bab-4-desain-arsitektur/T19-blueprint.md) | Selesai |
 | T20 | Gaya arsitektur terpilih | BAB IV, §4.2, Gambar 4.11 | [T20-gaya-arsitektur.md](laporan/bab-4-desain-arsitektur/T20-gaya-arsitektur.md) | Selesai |
 | T21 | Pola arsitektur terpilih | BAB IV, §4.2, Gambar 4.12 | [T21-pola-arsitektur.md](laporan/bab-4-desain-arsitektur/T21-pola-arsitektur.md) | Selesai |
-| T30 | Kesimpulan dan rekomendasi | BAB VI | [T30-kesimpulan-dan-rekomendasi.md](laporan/bab-6-penutup/T30-kesimpulan-dan-rekomendasi.md) | Tunda, menunggu BAB IV selesai |
-| T32 | Referensi dan finalisasi | Daftar pustaka dan PDF akhir | [T32-daftar-pustaka.md](laporan/daftar-pustaka/T32-daftar-pustaka.md) dan folder `hasil/` | Tunda, menunggu semua bagian digabung |
+| T30 | Kesimpulan dan rekomendasi | BAB VI | [T30-kesimpulan-dan-rekomendasi.md](laporan/bab-6-penutup/T30-kesimpulan-dan-rekomendasi.md) | Selesai |
+| T32 | Referensi dan finalisasi | Daftar pustaka dan PDF akhir | [T32-daftar-pustaka.md](laporan/daftar-pustaka/T32-daftar-pustaka.md) dan folder `hasil/` | Tunda, menunggu persetujuan laporan gabungan |
 
 ### Muhammad Adrian
 
@@ -133,7 +133,7 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 
 | Selesai | Tunda | Gagal | Total item |
 |---:|---:|---:|---:|
-| 30 | 2 | 0 | 32 |
+| 31 | 1 | 0 | 32 |
 
 ## Panduan pembaruan
 

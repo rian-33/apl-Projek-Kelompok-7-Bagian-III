@@ -3,13 +3,13 @@
 **Nama:** Rendi Pratama  
 **NIM:** 13020240184  
 **Bagian:** T30 – Kesimpulan dan rekomendasi  
-**Status:** Tunda, disesuaikan setelah BAB IV selesai
+**Status:** Selesai
 
 ## 6.1 Kesimpulan dan rekomendasi
 
-Laporan ini merancang arsitektur Layanan Peminjaman Ruang Laboratorium FIKOM UMI agar mahasiswa dapat mengetahui ketersediaan ruangan tanpa bertanya kepada laboran. Rancangannya memakai gaya Client-Server dan pola Layered, ditambah pola desain State, Repository, dan Adapter. Enam keputusan utamanya dicatat pada ADR-001 sampai ADR-006.
+Laporan ini merancang arsitektur Layanan Peminjaman Ruang Laboratorium FIKOM UMI agar mahasiswa dapat mengetahui ketersediaan ruangan tanpa bertanya kepada laboran. Rancangannya memakai gaya Client-Server dan pola Layered, ditambah pola desain State, Repository, dan Adapter. Enam keputusan utamanya dicatat pada ADR-001 sampai ADR-006 dan sudah disetujui kelompok.
 
-Ketiga tujuan desain sudah memiliki rancangan, tetapi buktinya belum sama kuat. Layanan Ketersediaan dirancang untuk menampilkan ketersediaan ruangan, dan waktu tampilnya belum diukur. Pencegahan dua peminjaman pada slot yang sama sudah diuji pada prototipe. Dari 120 putaran dengan penguncian, tidak ada jadwal yang bentrok. Pada 3 putaran, sebagian pengajuan melewati batas tunggu 3 detik karena pengaturan utas server. Menurut perhitungan, status permohonan tampil paling lama sekitar 32 detik setelah keputusan disimpan.
+Ketiga tujuan desain sudah memiliki rancangan, tetapi buktinya belum sama kuat. Layanan Ketersediaan dirancang untuk menampilkan ketersediaan ruangan, dan waktu tampilnya belum diukur. Pencegahan dua peminjaman pada slot yang sama sudah diuji dua kali pada prototipe. Dari 360 putaran dengan penguncian, tidak ada jadwal yang bentrok. Pada 3 putaran di uji pertama, sebagian pengajuan melewati batas tunggu 3 detik karena pengaturan utas server. Menurut perhitungan, status permohonan tampil paling lama sekitar 32 detik setelah keputusan disimpan.
 
 Sembilan driver prioritas tinggi sudah terhubung dengan keputusan, diagram, dan evaluasi, tetapi semuanya masih berstatus Sebagian. Dua driver belum tertangani, yaitu ketersediaan layanan (QA-06) dan batas waktu permohonan Menunggu (CRN-05). Target pemeliharaan (QA-05) baru terpenuhi untuk pergantian pemberi persetujuan, sedangkan penambahan tahap persetujuan masih memerlukan perubahan kode.
 

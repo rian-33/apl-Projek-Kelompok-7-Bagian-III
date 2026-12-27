@@ -51,7 +51,7 @@ _Cache_ tidak dipilih karena data jadwal laboratorium FIKOM relatif kecil dan in
 | LayananKetersediaan | Menyusun daftar ruangan kosong dan terpakai | `cariKetersediaan(tanggal): List<SlotJadwal>` |
 | LayananPeminjaman | Memproses pengajuan dalam satu transaksi | `ajukan(permohonan): Hasil` |
 | JadwalRepository | Membaca, mengunci, dan menyimpan slot | `cariByTanggal(tanggal): List<SlotJadwal>`, `simpanJikaKosong(slot): Boolean`, `lepaskan(slot)` |
-| PermohonanRepository | Menyimpan dan membaca permohonan | `simpan(p)`, `cariByNim(nim): List<Permohonan>`, `perbarui(p)` |
+| PermohonanRepository | Menyimpan dan membaca permohonan | `simpan(p)`, `cariById(id): Permohonan`, `cariByNim(nim): List<Permohonan>`, `perbarui(p)` |
 
 ## Langkah 6. Sketsa view dan keputusan desain
 
