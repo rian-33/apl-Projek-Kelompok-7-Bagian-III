@@ -3,7 +3,7 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T26 – Evaluasi ATAM  
-**Status:** Tunda, menunggu tinjauan dan persetujuan kelompok
+**Status:** Selesai
 
 Evaluasi memeriksa apakah rancangan pada BAB IV dan ADR-001 sampai ADR-006 mendukung enam skenario kualitas. Hasil evaluasi UTS dipakai sebagai masukan dan disesuaikan dengan keputusan yang baru.
 
@@ -13,7 +13,7 @@ Evaluasi memeriksa apakah rancangan pada BAB IV dan ADR-001 sampai ADR-006 mendu
 |---|---|
 | Metode dan alasan | ATAM ringkas [7], ditambah uji prototipe untuk QA-02. ATAM dipilih karena rancangan harus memenuhi beberapa atribut kualitas yang saling memengaruhi. SAAM lebih banyak menilai kemudahan perubahan. |
 | Ruang lingkup | QA-01 sampai QA-06 terhadap gaya, pola, dan ADR. Kinerja penempatan pada node dan cloud belum dinilai. |
-| Peserta / tanggal | Berupa telaah dokumen. Tinjauan bersama kelompok belum tercatat, dan pihak laboratorium belum dilibatkan. |
+| Peserta / tanggal | Berupa telaah dokumen yang disetujui anggota kelompok. Tanggal tinjauan bersama tidak dicatat, dan pihak laboratorium belum dilibatkan. |
 | Artefak desain | T04, T05, Gambar 2.1, Gambar 4.4 sampai Gambar 4.15, dan ADR-001 sampai ADR-006. |
 
 ## Analisis skenario
