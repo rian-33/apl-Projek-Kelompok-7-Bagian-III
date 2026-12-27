@@ -123,7 +123,7 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 | T13 | Sequence diagram | BAB IV, §4.1.8, Gambar 4.7 | [T13-sequence-diagram.md](laporan/bab-4-desain-arsitektur/T13-sequence-diagram.md) | Selesai |
 | T14 | Activity diagram | BAB IV, §4.1.9, Gambar 4.8 | [T14-activity-diagram.md](laporan/bab-4-desain-arsitektur/T14-activity-diagram.md) | Selesai |
 | T15 | State machine diagram | BAB IV, §4.1.10, Gambar 4.9 | [T15-state-machine-diagram.md](laporan/bab-4-desain-arsitektur/T15-state-machine-diagram.md) | Selesai |
-| T26 | Evaluasi ATAM | BAB V, §5.1 | [T26-evaluasi-atam.md](laporan/bab-5-evaluasi-arsitektur/T26-evaluasi-atam.md) | Tunda, menunggu tinjauan kelompok serta isi RS-02 dan RS-04 |
+| T26 | Evaluasi ATAM | BAB V, §5.1 | [T26-evaluasi-atam.md](laporan/bab-5-evaluasi-arsitektur/T26-evaluasi-atam.md) | Tunda, menunggu tinjauan dan persetujuan kelompok |
 | T27 | Matriks pelacakan driver | BAB V, §5.3 | [T27-pelacakan-driver.md](laporan/bab-5-evaluasi-arsitektur/T27-pelacakan-driver.md) | Selesai |
 | T28 | Pengujian aktual skenario QA | BAB V, §5.1 | [T28-pengujian-skenario-qa.md](laporan/bab-5-evaluasi-arsitektur/T28-pengujian-skenario-qa.md) dan folder [bukti-evaluasi/](bukti-evaluasi/) | Selesai |
 | T29 | Repository dan bukti kontribusi | Tautan repository dan bukti kontribusi | [T29-bukti-kontribusi.md](laporan/lampiran/T29-bukti-kontribusi.md) | Selesai |
