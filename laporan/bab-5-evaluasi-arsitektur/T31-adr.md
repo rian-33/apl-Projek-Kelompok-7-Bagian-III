@@ -34,6 +34,6 @@ ADR-003 ditampilkan lengkap karena menjadi dasar pencegahan jadwal bentrok, dan 
 | Alternatif | Penguncian optimistis: tidak ada antrean, tetapi setiap layanan harus menangani konflik versi. SQL di setiap layanan: kelas lebih sedikit, tetapi pemeriksaan slot dapat terlewat. Jadwal akademik diperiksa terpisah: jadwal tidak perlu disalin, tetapi dua sumber harus selalu cocok. |
 | Keuntungan | Dua pengajuan tidak dapat memakai slot yang sama. Pengajuan untuk slot lain tidak ikut menunggu. |
 | Kekurangan | Pengajuan pada slot yang sama harus antre dan dapat menghabiskan utas server (CRN-02, RS-01). Jumlah kelas bertambah. Jadwal akademik harus diisi sebelum peminjaman dibuka. |
-| Bukti | Hasil uji prototipe pada Tabel 5.4. Uji lewat REST API belum dilakukan. |
+| Bukti | Pada uji ulang prototipe, 240 dari 240 putaran memenuhi target 1 diterima dan 99 ditolak. Tanpa penguncian, 40 dari 40 putaran bentrok (Tabel 5.4). Uji lewat REST API belum dilakukan. |
 
 Isi lengkap keenam ADR ada pada Lampiran A, yaitu folder `adr/`.
