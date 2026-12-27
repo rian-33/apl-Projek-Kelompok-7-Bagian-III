@@ -1,6 +1,6 @@
 # ADR-003: Penyimpanan slot melalui Repository dengan penguncian per slot
 
-- Status: Diusulkan
+- Status: Disetujui
 - Tanggal: 24 Desember 2026
 - Driver: UC-02, QA-02, CON-01, CRN-02
 - Riwayat: Memperbarui ADR-003 laporan UTS.

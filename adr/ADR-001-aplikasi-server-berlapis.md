@@ -1,6 +1,6 @@
 # ADR-001: Satu aplikasi server berlapis dengan gaya Client-Server
 
-- Status: Diusulkan
+- Status: Disetujui
 - Tanggal: 24 Desember 2026
 - Driver: CON-03, CON-04, CRN-01, QA-02, QA-05
 - Riwayat: Memperbarui ADR-001 Tugas Kelompok 1.

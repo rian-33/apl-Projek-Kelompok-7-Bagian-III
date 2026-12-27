@@ -3,9 +3,9 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T31 – Architecture Decision Record (ADR)  
-**Status:** Tunda, menunggu persetujuan kelompok
+**Status:** Selesai
 
-ADR ditulis dengan format Nygard [8], ditambah alternatif dan rasional. Enam keputusan pada Tabel 5.5 masih berstatus Diusulkan sampai disetujui kelompok. ADR-003 ditulis lengkap di bawah karena menyangkut QA-02, yaitu ASR utama. ADR lainnya ada di Lampiran A, yaitu folder `adr/`.
+ADR ditulis dengan format Nygard [8], ditambah alternatif dan rasional. Enam keputusan pada Tabel 5.5 berstatus Disetujui oleh kelompok. ADR-003 ditulis lengkap di bawah karena menyangkut QA-02, yaitu ASR utama. ADR lainnya ada di Lampiran A, yaitu folder `adr/`.
 
 **Tabel 5.5** Ringkasan keputusan arsitektur
 
@@ -25,7 +25,7 @@ ID driver pada ADR memakai arti di BAB III. Padanannya dengan BAB II ada pada T2
 | Aspek | Isian |
 |---|---|
 | Judul dan nomor | ADR-003 Penyimpanan slot melalui Repository dengan penguncian per slot |
-| Status dan tanggal | Diusulkan, 24 Desember 2026. Memperbarui ADR-003 laporan UTS. |
+| Status dan tanggal | Disetujui. Ditulis 24 Desember 2026. Memperbarui ADR-003 laporan UTS. |
 | Konteks | Informasi ketersediaan hanya berguna jika benar, dan asisten laboratorium menyebut jadwal bertabrakan sebagai kendala (B-02). Dari 100 pengajuan serentak pada slot yang sama, hanya satu yang boleh tersimpan (QA-02). Jadwal akademik harus didahulukan (CON-01). |
 | Alternatif | (1) Penguncian pesimistis pada baris slot. (2) Penguncian optimistis dengan nomor versi. (3) Hanya kunci unik di basis data tanpa penguncian. |
 | Keputusan | Memakai alternatif 1. Waktu pemakaian dibagi menjadi slot tetap, dan baris slot dibuat saat jadwal semester diisi. Slot untuk jadwal akademik langsung ditandai terpakai. LayananPeminjaman menyimpan slot hanya lewat `JadwalRepository.simpanJikaKosong()`, yang mengunci baris dengan `SELECT … FOR UPDATE`, memeriksa slot, lalu menyimpan atau membatalkan transaksi. Peminjaman lebih dari satu slot mengunci baris menurut urutan waktu. Batas tunggu kunci diusulkan 3 detik. |

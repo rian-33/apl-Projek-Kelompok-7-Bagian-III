@@ -1,6 +1,6 @@
 # ADR-006: Hak akses berdasarkan peran dan catatan audit
 
-- Status: Diusulkan
+- Status: Disetujui
 - Tanggal: 24 Desember 2026
 - Driver: UC-03, UC-05, QA-04, QA-05, CON-02, CRN-03
 - Riwayat: Keputusan baru, belum ada pada laporan UTS.

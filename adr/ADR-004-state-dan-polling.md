@@ -1,6 +1,6 @@
 # ADR-004: Status permohonan dengan pola State dan polling 30 detik
 
-- Status: Diusulkan
+- Status: Disetujui
 - Tanggal: 24 Desember 2026
 - Driver: UC-03, UC-04, QA-03, CON-02
 - Riwayat: Memperbarui ADR-004 laporan UTS.

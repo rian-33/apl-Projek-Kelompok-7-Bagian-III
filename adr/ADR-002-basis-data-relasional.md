@@ -1,6 +1,6 @@
 # ADR-002: Basis data relasional untuk jadwal dan permohonan
 
-- Status: Diusulkan
+- Status: Disetujui
 - Tanggal: 24 Desember 2026
 - Driver: UC-01, QA-01, QA-02
 - Riwayat: Memperbarui ADR-002 Tugas Kelompok 1.

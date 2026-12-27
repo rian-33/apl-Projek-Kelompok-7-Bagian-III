@@ -1,6 +1,6 @@
 # ADR-005: Adapter untuk SIAKAD/SSO dan gateway notifikasi
 
-- Status: Diusulkan
+- Status: Disetujui
 - Tanggal: 24 Desember 2026
 - Driver: CRN-03, CRN-04, QA-04
 - Riwayat: Keputusan baru, belum ada pada laporan UTS.

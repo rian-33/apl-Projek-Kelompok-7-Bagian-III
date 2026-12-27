@@ -127,13 +127,13 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 | T27 | Matriks pelacakan driver | BAB V, §5.3 | [T27-pelacakan-driver.md](laporan/bab-5-evaluasi-arsitektur/T27-pelacakan-driver.md) | Selesai |
 | T28 | Pengujian aktual skenario QA | BAB V, §5.1 | [T28-pengujian-skenario-qa.md](laporan/bab-5-evaluasi-arsitektur/T28-pengujian-skenario-qa.md) dan folder [bukti-evaluasi/](bukti-evaluasi/) | Selesai |
 | T29 | Repository dan bukti kontribusi | Tautan repository dan bukti kontribusi | [T29-bukti-kontribusi.md](laporan/lampiran/T29-bukti-kontribusi.md) | Selesai |
-| T31 | Architecture Decision Record (ADR) | BAB V, §5.2 dan Lampiran A | [T31-adr.md](laporan/bab-5-evaluasi-arsitektur/T31-adr.md) dan folder [adr/](adr/) | Tunda, menunggu persetujuan kelompok |
+| T31 | Architecture Decision Record (ADR) | BAB V, §5.2 dan Lampiran A | [T31-adr.md](laporan/bab-5-evaluasi-arsitektur/T31-adr.md) dan folder [adr/](adr/) | Selesai |
 
 ## Rekapitulasi status
 
 | Selesai | Tunda | Gagal | Total item |
 |---:|---:|---:|---:|
-| 28 | 4 | 0 | 32 |
+| 29 | 3 | 0 | 32 |
 
 ## Panduan pembaruan
 
