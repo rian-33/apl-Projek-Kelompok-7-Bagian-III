@@ -3,7 +3,7 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T28 – Pengujian aktual skenario QA  
-**Status:** Tunda, menunggu persetujuan dan berkas uji pertama dari Rendi
+**Status:** Selesai
 
 Pengujian mengikuti urutan evaluasi pada T05, yaitu QA-02, QA-01, lalu QA-03. Yang sudah diuji baru penguncian slot untuk QA-02 pada prototipe basis data. Pengujiannya dilakukan dua kali.
 
