@@ -3,7 +3,7 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T27 – Matriks pelacakan driver  
-**Status:** Tunda, menunggu persetujuan
+**Status:** Selesai
 
 Tabel 5.7 menghubungkan setiap driver pada BAB II dengan keputusan, diagram, dan hasil evaluasinya. Sebagian berarti driver sudah dirancang, tetapi buktinya belum lengkap. Belum berarti driver belum dirancang atau belum memiliki cara uji.
 
