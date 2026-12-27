@@ -3,7 +3,7 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T29 – Repository dan bukti kontribusi  
-**Status:** Tunda, menunggu persetujuan
+**Status:** Selesai
 
 Repository: https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III
 
