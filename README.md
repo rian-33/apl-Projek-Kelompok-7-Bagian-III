@@ -7,7 +7,7 @@
 | Keterangan | Isi |
 |---|---|
 | Kelompok | 07-Bagian III |
-| Kelas | C2 & C3 |
+| Kelas | C2 & C4 |
 | Judul proyek / layanan inti | Perancangan Arsitektur Layanan Smart Campus UMI |
 | Dosen pengampu | Mardiyyah Hasnawi, S.Kom., M.T., MTA |
 | Program studi / fakultas | Teknik Informatika|
