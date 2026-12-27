@@ -126,7 +126,7 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 | T26 | Evaluasi ATAM | BAB V, §5.1 | [T26-evaluasi-atam.md](laporan/bab-5-evaluasi-arsitektur/T26-evaluasi-atam.md) | Tunda, menunggu tinjauan kelompok serta isi RS-02 dan RS-04 |
 | T27 | Matriks pelacakan driver | BAB V, §5.3 | [T27-pelacakan-driver.md](laporan/bab-5-evaluasi-arsitektur/T27-pelacakan-driver.md) | Selesai |
 | T28 | Pengujian aktual skenario QA | BAB V, §5.1 | [T28-pengujian-skenario-qa.md](laporan/bab-5-evaluasi-arsitektur/T28-pengujian-skenario-qa.md) dan folder [bukti-evaluasi/](bukti-evaluasi/) | Selesai |
-| T29 | Repository dan bukti kontribusi | Tautan repository dan bukti kontribusi | [T29-bukti-kontribusi.md](laporan/lampiran/T29-bukti-kontribusi.md) | Tunda, diperbarui terakhir setelah finalisasi T30 dan T32 |
+| T29 | Repository dan bukti kontribusi | Tautan repository dan bukti kontribusi | [T29-bukti-kontribusi.md](laporan/lampiran/T29-bukti-kontribusi.md) | Tunda, menunggu persetujuan |
 | T31 | Architecture Decision Record (ADR) | BAB V, §5.2 dan Lampiran A | [T31-adr.md](laporan/bab-5-evaluasi-arsitektur/T31-adr.md) dan folder [adr/](adr/) | Tunda, menunggu persetujuan kelompok dan pencocokan dengan ADR asli |
 
 ## Rekapitulasi status

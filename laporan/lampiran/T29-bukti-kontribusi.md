@@ -3,11 +3,11 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T29 – Repository dan bukti kontribusi  
-**Status:** Tunda, diperbarui terakhir setelah finalisasi T30 dan T32
+**Status:** Tunda, menunggu persetujuan
 
 Repository: https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III
 
-Data diambil dari `git log` sampai commit `3a0fa3d`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
+Data diambil dari `git log` sampai commit `c550156`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
 
 ## Anggota dan akun
 
@@ -15,11 +15,11 @@ Data diambil dari `git log` sampai commit `3a0fa3d`, 27 Desember 2026. Commit pe
 |---|---|---|---:|---|
 | Muh. Ammar Samkhan | 13020240112 | Ammar1234567-gif | 30 | T01–T06, T10, T11 |
 | Rendi Pratama | 13020240184 | RenDY-16 | 10 | T07–T09, T19–T21, T30, T32 |
-| Muhammad Adrian | 13020240262 | rian-33 | 3 | T12, T16–T18, T22–T25 |
-| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 12 | T13–T15, T26–T29, T31 |
-| **Jumlah** | | | **55** | 32 tugas |
+| Muhammad Adrian | 13020240262 | rian-33 | 21 | T12, T16–T18, T22–T25 |
+| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 20 | T13–T15, T26–T29, T31 |
+| **Jumlah** | | | **81** | 32 tugas |
 
-Muhammad Adrian memakai akun rian-33, pemilik repository.
+Muhammad Adrian memakai akun rian-33, pemilik repository. T30 dan T32 milik Rendi sudah diunggah, tetapi masih berstatus Tunda di README.
 
 ## Daftar commit
 
@@ -75,8 +75,34 @@ Muhammad Adrian memakai akun rian-33, pemilik repository.
 | [8e41952](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8e41952415fc570c8fdc7b3d013fba03ff501e7d) | Ammar1234567-gif | Update README.md |
 | [0920ab8](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/0920ab80361fda6f0709a5b270c04f9286095e5c) | Ammar1234567-gif | Update README.md |
 | [3ab5a0b](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/3ab5a0b6036ca0fa9309c2517002e713a10926bc) | Ammar1234567-gif | Update README.md |
-| [c3f1e83](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c3f1e83556d645691da94b116deb4cb2bbec0a3f) | rian-33 | [T12-T25] Tambah bagian Muhammad Adrian |
-| [b028f19](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b028f19472ed62ffb2117cbd6b7688341d2fa03e) | Fhmii-png | [T31] Sesuaikan ADR dengan BAB II |
-| [42349b6](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/42349b6d117cf2b11f19a4a53e06fd7f0cdb033e) | Fhmii-png | [T28] Lengkapi target dan rencana uji QA |
-| [ecd9348](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/ecd9348fde749412eb2e421cd61792f51d42889d) | Fhmii-png | [T26] Lengkapi evaluasi ATAM |
-| [3a0fa3d](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/3a0fa3d88489d099fbbfdcddc3b6147e4500c170) | Fhmii-png | [T27] Lengkapi pelacakan driver dan diagram |
+| [ecc76b0](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/ecc76b0d9672d4b0bf16aa42e30c3c6d22577794) | rian-33 | [T12-T25] Tambah bagian Muhammad Adrian |
+| [82b2334](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/82b2334943038dfc49916b33d8894b2441f808a2) | Fhmii-png | [T31] Sesuaikan ADR dengan BAB II |
+| [fa128d6](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/fa128d667e15cfca85083581254dd0e405877a86) | Fhmii-png | [T28] Lengkapi target dan rencana uji QA |
+| [a405221](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a405221b26f8ccc337e8957df400c144be09eb61) | Fhmii-png | [T26] Lengkapi evaluasi ATAM |
+| [dae7275](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/dae72757030a55bf71cc4fc4da8f9ea6d7a3aaba) | Fhmii-png | [T27] Lengkapi pelacakan driver dan diagram |
+| [8356e0e](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8356e0e69f66e6bacbd2b2c1c8f072075ddd42eb) | Fhmii-png | [T29] Perbarui bukti kontribusi |
+| [c31988f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c31988fc66dc75d9627f381fbaadecc788116cff) | rian-33 | Revert "[T12-T25] Tambah bagian Muhammad Adrian" |
+| [eaf9f3f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/eaf9f3f892a9a9ae0bee0c60a05170585ec21d5d) | Fhmii-png | [T28] Tambah uji ulang QA-02 |
+| [f09ac3f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f09ac3f5178b2ff0013cedbfb62e183841affc73) | Fhmii-png | [T26] Sesuaikan hasil uji QA-02 |
+| [c1a0876](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c1a0876a432ecd21dcf3c250e5d4bf29c3c9557d) | Fhmii-png | [T27] Sesuaikan hasil uji QA-02 |
+| [0812562](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/0812562dc99c9937afabc510bd76b30d270db9a3) | Fhmii-png | [T27] Tandai pelacakan driver selesai |
+| [7b8ae29](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/7b8ae290d290a0cfe2ae5fdf79a8e26c8ef2d9a8) | Fhmii-png | [T28] Tandai pengujian skenario QA selesai |
+| [f36c7fd](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/f36c7fd00d6c0a47bdb9cfc0d3f74ba22f1c49ae) | rian-33 | [T12] Tambah gambar 4.4 class diagram |
+| [2889d2f](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/2889d2f2b6b706462317c642dc99a483522bc5c2) | rian-33 | [T12] Tambah laporan class diagram |
+| [4c1fed0](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/4c1fed02f844bf6304223b7b6578c61f94a6de3d) | rian-33 | [T16] Tambah gambar 4.5 component diagram |
+| [ba48ab0](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/ba48ab08deaf608723198f35d6bf35cf4e8f7795) | rian-33 | [T16] Tambah laporan component diagram |
+| [b50fe1d](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b50fe1defcdcfdc864f267021e794e870d92f886) | rian-33 | [T17] Tambah gambar 4.6 package diagram |
+| [82474f1](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/82474f1a2e0914e58103c7586d8fb189be1226d1) | rian-33 | [T17] Tambah laporan package diagram |
+| [b8c1bed](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b8c1bed45483589399c9212a3f64f12fc566456f) | rian-33 | [T18] Tambah gambar 4.10 deployment diagram |
+| [fbad8af](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/fbad8af4ccf2d9004ce594552a26bd9281806fa2) | rian-33 | [T18] Tambah laporan deployment diagram |
+| [36487f2](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/36487f24517f41c98290d8e54ffd9f813f3bf9b5) | rian-33 | [T22] Tambah gambar 4.13 pola State |
+| [716a0c2](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/716a0c2813737aec0d1157180a585e848a461f7e) | rian-33 | [T22] Tambah laporan pola State |
+| [162372c](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/162372cfa5804b4def1adac256b9813f7da3ea99) | rian-33 | [T23] Tambah gambar 4.14 pola Repository |
+| [debea2d](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/debea2df70e8fe96d6d3c0916c799bd469013b9a) | rian-33 | [T23] Tambah laporan pola Repository |
+| [530fe48](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/530fe48c83ca36904bc1f9cbcd5e19db9c8c468f) | rian-33 | [T24] Tambah gambar 4.15 pola Adapter |
+| [c3213e9](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c3213e943b70e6f6af7d2b66bbb7c2a1f3bc1fc6) | rian-33 | [T24] Tambah laporan pola Adapter |
+| [d4016f6](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/d4016f62fa241b7e9db3a87387d15f3b0f46bbb1) | rian-33 | [T25] Tambah pemetaan 4+1 view, alokasi cloud, dan referensi [9] |
+| [b17faab](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b17faab4ab408e0367420f6c8883886263d96af8) | rian-33 | [README] Perbarui status tugas Muhammad Adrian dan rekapitulasi |
+| [e4014c5](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/e4014c5c2023c076b628e123bc5ace89bf229c8d) | rian-33 | Update README.md |
+| [a89b6a3](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/a89b6a366d00635d2d54a682c96ed4227b540106) | Fhmii-png | [T31] Tambah bukti pada setiap ADR |
+| [c550156](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c550156a7fbba22413f9251ba25f2c5e4f0434a2) | Fhmii-png | [T26] Lengkapi tindak lanjut risiko |
