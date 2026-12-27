@@ -32,6 +32,6 @@ Layanan Peminjaman Ruang Laboratorium FIKOM UMI berada di bawah subsistem Layana
 | Asisten Laboratorium | Membantu kegiatan dan mengawasi pemakaian | Rendah | Tinggi | Mengetahui siapa memakai ruangan dan kapan |
 | Kepala Laboratorium | Mengatur jadwal, memberi izin, mengelola fasilitas | Tinggi | Tinggi | Penggunaan tertib, fasilitas terjaga, jadwal tidak bentrok |
 
-![Gambar 1.1](gambar/gambar-1-1-peta-stakeholder.png)
+![Gambar 1.1](../../diagram/bab-1-pendahuluan/gambar-1.1-peta-stakeholder.png)
 
 **Gambar 1.1** Peta power/interest stakeholder. Penilaian power dan interest adalah analisis tim.  
