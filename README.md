@@ -107,14 +107,14 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 
 | ID | Item pekerjaan | Target keluaran | Berkas | Status |
 |---|---|---|---|---|
-| T12 | Class diagram | BAB IV, §4.1.5, Gambar 4.4 | [T12-class-diagram.md](laporan/bab-4-desain-arsitektur/T12-class-diagram.md) | Selesai |
-| T16 | Component diagram | BAB IV, §4.1.6, Gambar 4.5 | [T16-component-diagram.md](laporan/bab-4-desain-arsitektur/T16-component-diagram.md) | Selesai |
-| T17 | Package diagram | BAB IV, §4.1.7, Gambar 4.6 | [T17-package-diagram.md](laporan/bab-4-desain-arsitektur/T17-package-diagram.md) | Selesai |
-| T18 | Deployment diagram | BAB IV, §4.1.11, Gambar 4.10 | [T18-deployment-diagram.md](laporan/bab-4-desain-arsitektur/T18-deployment-diagram.md) | Selesai |
-| T22 | Pola desain 1: State | BAB IV, §4.2, Gambar 4.13 | [T22-pola-desain-1.md](laporan/bab-4-desain-arsitektur/T22-pola-desain-1.md) | Selesai |
-| T23 | Pola desain 2: Repository | BAB IV, §4.2, Gambar 4.14 | [T23-pola-desain-2.md](laporan/bab-4-desain-arsitektur/T23-pola-desain-2.md) | Selesai |
-| T24 | Pola desain 3: Adapter | BAB IV, §4.2, Gambar 4.15 | [T24-pola-desain-3.md](laporan/bab-4-desain-arsitektur/T24-pola-desain-3.md) | Selesai |
-| T25 | 4+1 view dan pemetaan cloud | BAB IV, §4.1.3 dan §4.3 | [T25-pemetaan-view-dan-cloud.md](laporan/bab-4-desain-arsitektur/T25-pemetaan-view-dan-cloud.md) | Selesai |
+| T12 | Class diagram | BAB IV, §4.1.5, Gambar 4.4 | `T12-class-diagram.md` | Tunda |
+| T16 | Component diagram | BAB IV, §4.1.6, Gambar 4.5 | `T16-component-diagram.md` | Tunda |
+| T17 | Package diagram | BAB IV, §4.1.7, Gambar 4.6 | `T17-package-diagram.md` | Tunda |
+| T18 | Deployment diagram | BAB IV, §4.1.11, Gambar 4.10 | `T18-deployment-diagram.md` | Tunda |
+| T22 | Pola desain 1 (nama pola ditetapkan kemudian) | BAB IV, §4.2, Gambar 4.13 | `T22-pola-desain-1.md` | Tunda |
+| T23 | Pola desain 2 (nama pola ditetapkan kemudian) | BAB IV, §4.2, Gambar 4.14 | `T23-pola-desain-2.md` | Tunda |
+| T24 | Pola desain 3 (nama pola ditetapkan kemudian) | BAB IV, §4.2, Gambar 4.15 | `T24-pola-desain-3.md` | Tunda |
+| T25 | 4+1 view dan pemetaan cloud | BAB IV, §4.1.3 dan §4.3 | `T25-pemetaan-view-dan-cloud.md` | Tunda |
 
 ### Muh. Fahmi Ashar
 
@@ -133,7 +133,7 @@ Status awal mengikuti template: **Tunda** (belum tuntas dan masih dapat dilanjut
 
 | Selesai | Tunda | Gagal | Total item |
 |---:|---:|---:|---:|
-| 25 | 7 | 0 | 32 |
+| 9 | 23 | 0 | 32 |
 
 ## Panduan pembaruan
 
