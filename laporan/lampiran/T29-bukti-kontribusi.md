@@ -3,22 +3,23 @@
 **Nama:** Muh. Fahmi Ashar  
 **NIM:** 13020240333  
 **Bagian:** T29 – Repository dan bukti kontribusi  
-**Status:** Tunda, menunggu data commit terakhir setelah semua unggahan
+**Status:** Tunda, diperbarui terakhir setelah finalisasi T30 dan T32
 
 Repository: https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III
 
-Data diambil dari `git log` branch `main` sampai commit `3ab5a0b`, 27 Desember 2026 (WITA). Commit penggabungan (_merge_) tidak dihitung.
+Data diambil dari `git log` sampai commit `3a0fa3d`, 27 Desember 2026. Commit penggabungan (_merge_) dan commit pembaruan lampiran ini tidak dihitung. Jumlah commit hanya menunjukkan riwayat unggahan, bukan besarnya pekerjaan.
 
 ## Anggota dan akun
 
 | Nama | NIM | Akun GitHub | Commit | Tugas yang sudah diunggah |
 |---|---|---|---:|---|
 | Muh. Ammar Samkhan | 13020240112 | Ammar1234567-gif | 30 | T01–T06, T10, T11 |
-| Rendi Pratama | 13020240184 | RenDY-16 | 10 | T07, T08, T09, T19, T20, T21, T30, T32 |
-| Muhammad Adrian | 13020240262 | rian-33 | 2 | T12, T16, T17, T18, T22, T23, T24, T25 |
-| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 8 | T13, T14, T15, draf T26–T29 dan T31 |
+| Rendi Pratama | 13020240184 | RenDY-16 | 10 | T07–T09, T19–T21, T30, T32 |
+| Muhammad Adrian | 13020240262 | rian-33 | 3 | T12, T16–T18, T22–T25 |
+| Muh. Fahmi Ashar | 13020240333 | Fhmii-png | 12 | T13–T15, T26–T29, T31 |
+| **Jumlah** | | | **55** | 32 tugas |
 
-Muhammad Adrian memakai akun rian-33, pemilik repository. Jumlah commit pada tabel belum mencakup commit unggahan berkas T12–T25 dan pembaruan lampiran ini.
+Muhammad Adrian memakai akun rian-33, pemilik repository.
 
 ## Daftar commit
 
@@ -74,3 +75,8 @@ Muhammad Adrian memakai akun rian-33, pemilik repository. Jumlah commit pada tab
 | [8e41952](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/8e41952415fc570c8fdc7b3d013fba03ff501e7d) | Ammar1234567-gif | Update README.md |
 | [0920ab8](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/0920ab80361fda6f0709a5b270c04f9286095e5c) | Ammar1234567-gif | Update README.md |
 | [3ab5a0b](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/3ab5a0b6036ca0fa9309c2517002e713a10926bc) | Ammar1234567-gif | Update README.md |
+| [c3f1e83](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/c3f1e83556d645691da94b116deb4cb2bbec0a3f) | rian-33 | [T12-T25] Tambah bagian Muhammad Adrian |
+| [b028f19](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/b028f19472ed62ffb2117cbd6b7688341d2fa03e) | Fhmii-png | [T31] Sesuaikan ADR dengan BAB II |
+| [42349b6](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/42349b6d117cf2b11f19a4a53e06fd7f0cdb033e) | Fhmii-png | [T28] Lengkapi target dan rencana uji QA |
+| [ecd9348](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/ecd9348fde749412eb2e421cd61792f51d42889d) | Fhmii-png | [T26] Lengkapi evaluasi ATAM |
+| [3a0fa3d](https://github.com/rian-33/apl-Projek-Kelompok-7-Bagian-III/commit/3a0fa3d88489d099fbbfdcddc3b6147e4500c170) | Fhmii-png | [T27] Lengkapi pelacakan driver dan diagram |
